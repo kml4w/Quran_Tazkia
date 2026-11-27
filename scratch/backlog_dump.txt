@@ -1,0 +1,32 @@
+ | PRODUCT BACKLOG |  | 
+ | Aplikasi Al-Qur'an Tazkia — Platform Baca Qur'an, Hadist, Tajwid, Kuis & Gamifikasi, Jadwal Sholat, dan Donasi/Wakaf |  | 
+ | Disusun berdasarkan: prototype aplikasi (aplikasi_al_quran_tazkia.html & hadist.html) dan pola metodologi Backlog Aplikasi Bimbel Grase. Stack target: Laravel 13, PHP 8.5, PostgreSQL. |  | 
+ |  |  | 
+ | Tanggal Dibuat | 22 Agustus 2026 | 
+ | Disusun Oleh | Claude (Cowork) untuk Pengguna | 
+ | Total Item Backlog |  | 
+ | Stack Teknis | Laravel 13 · PHP 8.5 · PostgreSQL · Blade + Tailwind (Vite) + Alpine.js | 
+ |  |  | 
+ | Ringkasan Prioritas (MoSCoW) |  | 
+ | Prioritas | Jumlah Item | Total Story Points
+ | Must |  | 
+ | Should |  | 
+ | Could |  | 
+ | Won't |  | 
+ |  |  | 
+ | Ringkasan per Epic |  | 
+ | Epic | Jumlah Item | Total Story Points
+ | E1. Autentikasi & Landing (Home) |  | 
+ | E2. Direktori & Reader Al-Qur'an |  | 
+ | E3. Panduan Tajwid |  | 
+ | E4. Modul Hadist |  | 
+ | E5. Kuis & Gamifikasi |  | 
+ | E6. Jadwal Sholat |  | 
+ | E7. Donasi & Wakaf |  | 
+ | E8. Ekonomi Syariah (Ayat & Hadist Ekonomi) |  | 
+ | E9. Admin Console |  | 
+ | E10. Non-Fungsional, Keamanan & Infrastruktur |  | 
+ |  |  | 
+ | Catatan Prioritas MoSCoW: Must = wajib ada (MVP), Should = penting namun bisa menyusul, Could = nilai tambah jika waktu memungkinkan, Won't = di luar cakupan Rilis 1.0. |  | 
+ |  |  | 
+ | Catatan Sumber: Google Drive folder yang dibagikan tidak dapat diakses langsung oleh asisten (halaman dinamis/butuh sesi login), sehingga backlog ini disusun dari 2 file prototype yang diunggah (aplikasi_al_quran_tazkia.html & hadist.html). Jika ada dokumen SRS/BRD/SDD tambahan di folder tsb yang ingin disertakan, unggah langsung filenya agar backlog dapat disesuaikan/diperkaya. |  | 

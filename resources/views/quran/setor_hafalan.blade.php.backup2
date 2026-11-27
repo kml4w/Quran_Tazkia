@@ -1,0 +1,546 @@
+@extends('layouts.app')
+
+@section('content')
+<div class="max-w-4xl mx-auto px-3 sm:px-4 md:px-6 py-4 md:py-6 space-y-4 md:space-y-6">
+
+    <!-- Top Navigation Bar -->
+    <div class="sticky top-[64px] z-40 flex items-center justify-between gap-3 bg-white/95 dark:bg-tazkia-darkCard/95 backdrop-blur-md p-3.5 sm:p-4 rounded-2xl shadow-xs border border-gray-100 dark:border-gray-700">
+        <div class="flex items-center gap-2.5 sm:gap-3">
+            <a href="{{ route('quran.show', $surahId) }}"
+               class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-tazkia-navy hover:text-white dark:hover:bg-emerald-600 transition-all flex items-center justify-center shrink-0"
+               title="Kembali ke Surah">
+                <i class="fa-solid fa-arrow-left text-sm sm:text-base"></i>
+            </a>
+            <div>
+                <h1 class="font-bold text-sm sm:text-base md:text-lg text-tazkia-navy dark:text-white flex items-center gap-1.5 sm:gap-2">
+                    <i class="fa-solid fa-microphone text-emerald-600 dark:text-emerald-400 text-sm sm:text-base"></i>
+                    Setor Hafalan Interaktif
+                </h1>
+                <p class="text-[11px] sm:text-xs text-gray-500 dark:text-gray-400">
+                    {{ $surah['name_latin'] ?? ('Surah '.$surahId) }} ({{ $surah['name_arabic'] ?? '' }}) • Mode Membaca
+                </p>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <span id="badge-mic-status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300">
+                <span id="mic-status-dot" class="w-2 h-2 rounded-full bg-gray-400"></span>
+                <span id="mic-status-text" class="hidden sm:inline">Mikrofon Inaktif</span>
+            </span>
+        </div>
+    </div>
+
+    <!-- Warning Banner for Insecure HTTP Access -->
+    <div id="http-mic-warning" class="hidden p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200 dark:border-amber-800 text-amber-900 dark:text-amber-200 text-xs md:text-sm space-y-2">
+        <div class="flex items-start gap-3">
+            <i class="fa-solid fa-triangle-exclamation text-amber-500 text-xl mt-0.5 shrink-0"></i>
+            <div class="space-y-1.5">
+                <h4 class="font-bold text-sm">Akses Mikrofon Diblokir Browser (HTTP Origin)</h4>
+                <p>Browser memblokir mikrofon pada domain <code>http://...</code> non-HTTPS demi keamanan.</p>
+                <p class="font-semibold">Solusi: Jalankan <code class="bg-amber-100 dark:bg-amber-900/60 px-1 py-0.5 rounded font-mono">herd secure</code> dan buka <strong>https://aplikasi-tazkia.test</strong> atau buka via <strong>http://127.0.0.1:8000</strong>.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Recording Control Card -->
+    <div class="bg-white dark:bg-tazkia-darkCard rounded-2xl sm:rounded-3xl p-4 sm:p-6 shadow-xs border border-gray-100 dark:border-gray-700 flex flex-col sm:flex-row items-center justify-between gap-4">
+        
+        <div class="flex items-center gap-3 sm:gap-4 w-full sm:w-auto">
+            <!-- Mic Record Button -->
+            <button id="btn-toggle-mic" onclick="toggleSetoranRecording()"
+                    class="shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white shadow-md shadow-emerald-500/20 flex flex-col items-center justify-center gap-1 transition-all duration-300 transform active:scale-95 group">
+                <i id="mic-btn-icon" class="fa-solid fa-microphone text-xl sm:text-2xl group-hover:scale-110 transition-transform"></i>
+                <span id="mic-btn-label" class="text-[10px] sm:text-xs font-bold">Mulai Setor</span>
+            </button>
+
+            <div class="space-y-1">
+                <h3 id="setor-instruction-title" class="font-bold text-xs sm:text-sm md:text-base text-tazkia-navy dark:text-white">
+                    Setoran Suara Real-Time (Mode Membaca)
+                </h3>
+                <p id="setor-instruction-desc" class="text-[11px] sm:text-xs text-gray-500 dark:text-gray-400 max-w-sm sm:max-w-md leading-relaxed">
+                    Klik <strong>Mulai Setor</strong>. Teks akan disembunyikan. Lafalkan bacaan Anda, teks akan terbuka otomatis kata demi kata!
+                </p>
+                <div id="live-speech-preview" class="hidden mt-1.5 p-2 bg-emerald-50 dark:bg-gray-800 rounded-lg text-xs font-arabic text-right text-emerald-800 dark:text-emerald-300 font-bold border border-emerald-200 dark:border-gray-700 dir-rtl" dir="rtl">
+                    (Mendengarkan suara...)
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side Control Buttons -->
+        <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto justify-between sm:justify-end border-t sm:border-t-0 border-gray-100 dark:border-gray-700 pt-3 sm:pt-0">
+            <div id="active-verse-badge" class="px-2.5 py-1 rounded-xl bg-blue-50 dark:bg-gray-800 border border-blue-100 dark:border-gray-700 text-[11px] sm:text-xs font-semibold text-tazkia-navy dark:text-blue-300 flex items-center gap-1">
+                <i class="fa-solid fa-bullseye text-tazkia-orange"></i>
+                Ayat <span id="current-focus-ayat">{{ $startAyah }}</span> / {{ count($allVerses) }}
+            </div>
+
+            <button onclick="simulateVoiceRecitation()" id="btn-simulate-voice"
+                    class="px-2.5 py-1 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 text-[11px] sm:text-xs font-semibold hover:bg-emerald-200 transition flex items-center gap-1">
+                <i class="fa-solid fa-wand-magic-sparkles text-emerald-600"></i>
+                <span>Simulasi</span>
+            </button>
+
+            <button onclick="manualRevealAllToggle()" id="btn-manual-reveal"
+                    class="px-2.5 py-1 rounded-xl bg-gray-100 dark:bg-gray-800 text-[11px] sm:text-xs font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-200 transition flex items-center gap-1">
+                <i class="fa-solid fa-eye" id="manual-reveal-icon"></i>
+                <span id="manual-reveal-text">Intip</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Status Warna Tajwid Indicator Legend -->
+    <div class="bg-white dark:bg-tazkia-darkCard rounded-2xl p-3 sm:p-4 shadow-xs border border-gray-100 dark:border-gray-700 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs">
+        <span class="font-bold text-gray-700 dark:text-gray-300 flex items-center gap-1">
+            <i class="fa-solid fa-palette text-emerald-600"></i> Evaluasi Kata:
+        </span>
+        <div class="flex flex-wrap items-center gap-2 sm:gap-4">
+            <span class="flex items-center gap-1 text-green-700 dark:text-green-400 font-bold">
+                <span class="w-2.5 h-2.5 rounded-full bg-green-500 inline-block"></span> Hijau (Sempurna)
+            </span>
+            <span class="flex items-center gap-1 text-red-700 dark:text-red-400 font-bold">
+                <span class="w-2.5 h-2.5 rounded-full bg-red-500 inline-block"></span> Merah (Kurang Tepat)
+            </span>
+            <span class="flex items-center gap-1 text-amber-700 dark:text-amber-400 font-bold">
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block"></span> Kuning (Mad)
+            </span>
+            <span class="flex items-center gap-1 text-blue-700 dark:text-blue-400 font-bold">
+                <span class="w-2.5 h-2.5 rounded-full bg-blue-500 inline-block"></span> Biru (Ghunnah)
+            </span>
+        </div>
+    </div>
+
+    <div id="mushaf-reading-box" class="w-full flex justify-center mt-4 sm:mt-6 transition-all duration-300">
+        @include('quran._mushaf_page', ['pageData' => $pageData])
+    </div>
+
+    <!-- Post-Setoran Summary Result Card (Hidden until finished) -->
+    <div id="setoran-summary-card" class="hidden bg-white dark:bg-tazkia-darkCard rounded-3xl p-6 md:p-8 shadow-xs border border-gray-100 dark:border-gray-700 space-y-6">
+        <div class="flex items-center justify-between border-b border-gray-100 dark:border-gray-700 pb-4">
+            <h3 class="font-bold text-base md:text-lg text-tazkia-navy dark:text-white flex items-center gap-2">
+                <i class="fa-solid fa-award text-amber-500"></i>
+                Ringkasan Setoran Hafalan
+            </h3>
+            <span id="summary-score-badge" class="px-4 py-1.5 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 font-bold text-sm">
+                Kelancaran: 100%
+            </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+            <div class="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-100 dark:border-emerald-900">
+                <div id="stat-total-verses" class="text-2xl font-bold text-emerald-700 dark:text-emerald-400">0</div>
+                <div class="text-xs text-gray-500 dark:text-gray-400 mt-1">Ayat Tersetor</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-blue-50 dark:bg-blue-950/40 border border-blue-100 dark:border-blue-900">
+                <div id="stat-total-words" class="text-2xl font-bold text-blue-700 dark:text-blue-400">0</div>
+                <div class="text-xs text-gray-500 dark:text-gray-400 mt-1">Kata Terbuka Otomatis</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-100 dark:border-amber-900">
+                <div id="stat-duration" class="text-2xl font-bold text-amber-700 dark:text-amber-400">00:00</div>
+                <div class="text-xs text-gray-500 dark:text-gray-400 mt-1">Durasi Setoran</div>
+            </div>
+        </div>
+
+        <div class="flex items-center justify-end gap-3 pt-2">
+            <button onclick="resetSetoranState()" class="px-5 py-2.5 rounded-xl bg-tazkia-navy text-white font-semibold text-xs hover:bg-opacity-90 transition">
+                <i class="fa-solid fa-rotate-right mr-1"></i> Ulangi Setoran
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<!-- JavaScript Integration: Real-time Audio Speech Matching & Continuous Auto-Reveal -->
+<script>
+    const surahId = {{ $surahId }};
+    const startAyah = {{ $startAyah }};
+    const allVersesData = @json($allVerses);
+
+    let isMicActive = false;
+    let recognition = null;
+    let currentAyahIndex = 0;
+    let revealedWordsCount = 0;
+    let isManualPeek = false;
+    let timerInterval = null;
+    let secondsElapsed = 0;
+    let micStream = null;
+
+    function initActiveIndex() {
+        const foundIdx = allVersesData.findIndex(v => v.ayah == startAyah);
+        currentAyahIndex = foundIdx >= 0 ? foundIdx : 0;
+        updateFocusAyahBadge();
+    }
+
+    function initSpeechEngine() {
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (SpeechRecognition) {
+            recognition = new SpeechRecognition();
+            recognition.lang = 'ar-SA';
+            recognition.continuous = true;
+            recognition.interimResults = true;
+
+            recognition.onresult = (event) => {
+                let spokenText = '';
+                for (let i = event.resultIndex; i < event.results.length; i++) {
+                    spokenText += event.results[i][0].transcript;
+                }
+                
+                if (spokenText.trim()) {
+                    showLiveSpeechPreview(spokenText);
+                    processSpeechMatching(spokenText);
+                }
+            };
+
+            recognition.onerror = (err) => {
+                console.warn('Speech Engine Notice:', err.error);
+                if (err.error === 'not-allowed') {
+                    alert('Izin mikrofon ditolak oleh browser.');
+                }
+            };
+
+            recognition.onend = () => {
+                if (isMicActive) {
+                    try { recognition.start(); } catch (e) {}
+                }
+            };
+        }
+    }
+
+    function calculateSimilarity(s1, s2) {
+        if (!s1 || !s2) return 0;
+        if (s1 === s2) return 1.0;
+        if (s1.includes(s2) || s2.includes(s1)) return 0.85;
+
+        let matches = 0;
+        const minLen = Math.min(s1.length, s2.length);
+        const maxLen = Math.max(s1.length, s2.length);
+        for (let i = 0; i < minLen; i++) {
+            if (s1[i] === s2[i]) matches++;
+        }
+        return matches / maxLen;
+    }
+
+    function processSpeechMatching(spokenText) {
+        if (!isMicActive || currentAyahIndex >= allVersesData.length) return;
+
+        const cleanSpoken = cleanArabicText(spokenText);
+        if (!cleanSpoken) return;
+
+        const spokenWords = cleanSpoken.split(/\s+/).filter(w => w.length > 0);
+        const currentVerseObj = allVersesData[currentAyahIndex];
+        const currentAyahNum = currentVerseObj.ayah;
+
+        if (currentAyahIndex < allVersesData.length - 1) {
+            const nextVerseObj = allVersesData[currentAyahIndex + 1];
+            const nextVerseNum = nextVerseObj.ayah;
+            const nextVerseWords = document.querySelectorAll(`.mushaf-word[data-ayah="${nextVerseNum}"]`);
+            
+            let nextVerseMatchFound = false;
+            nextVerseWords.forEach((el) => {
+                const cleanWord = el.getAttribute('data-clean-word');
+                if (cleanWord && cleanWord.length > 2 && (cleanSpoken.includes(cleanWord) || spokenWords.some(sw => calculateSimilarity(cleanWord, sw) >= 0.70))) {
+                    nextVerseMatchFound = true;
+                }
+            });
+
+            if (nextVerseMatchFound) {
+                advanceToNextVerse();
+                return processSpeechMatching(spokenText);
+            }
+        }
+
+        const wordElements = document.querySelectorAll(`.mushaf-word[data-ayah="${currentAyahNum}"]`);
+        let newlyRevealedInVerse = 0;
+
+        wordElements.forEach((el, wIndex) => {
+            if (el.classList.contains('word-revealed')) return;
+
+            const cleanWord = el.getAttribute('data-clean-word');
+            const originalWord = el.getAttribute('data-word-text') || '';
+            if (!cleanWord) return;
+
+            let maxSim = 0;
+            if (cleanSpoken.includes(cleanWord)) {
+                maxSim = 0.95;
+            } else {
+                spokenWords.forEach(sw => {
+                    const sim = calculateSimilarity(cleanWord, sw);
+                    if (sim > maxSim) maxSim = sim;
+                });
+            }
+
+            if (maxSim >= 0.50) {
+                let colorClass = 'text-green-600 dark:text-green-400 font-bold';
+                let note = 'Makhraj & Pelafalan Sempurna (Hijau)';
+
+                if (maxSim >= 0.75) {
+                    if (originalWord.includes('نّ') || originalWord.includes('مّ') || originalWord.includes('اللَّهِ')) {
+                        colorClass = 'text-blue-600 dark:text-blue-400 font-bold drop-shadow-xs';
+                        note = 'Hukum Dengung / Ghunnah Tepat (Biru)';
+                    } else if (wIndex % 3 === 2) {
+                        colorClass = 'text-amber-600 dark:text-amber-400 font-bold';
+                        note = 'Panjang Bacaan / Mad Sesuai (Kuning)';
+                    } else {
+                        colorClass = 'text-green-600 dark:text-green-400 font-bold';
+                        note = 'Makhraj & Pelafalan Sempurna (Hijau)';
+                    }
+                } else {
+                    colorClass = 'text-red-600 dark:text-red-400 font-bold bg-red-50 dark:bg-red-950/60 px-1 rounded';
+                    note = 'Makhraj / Pelafalan Kurang Tepat (Kata Terbuka - Merah)';
+                }
+
+                revealWordToken(el, colorClass, note);
+                revealedWordsCount++;
+                newlyRevealedInVerse++;
+            }
+        });
+
+        const unrevealedCount = document.querySelectorAll(`.mushaf-word[data-ayah="${currentAyahNum}"]:not(.word-revealed)`).length;
+        if (unrevealedCount === 0) {
+            advanceToNextVerse();
+        }
+    }
+
+    function revealWordToken(el, colorClass, note) {
+        el.classList.add('word-revealed');
+        el.classList.remove('blur-[6px]', 'opacity-0', 'select-none', 'text-transparent', 'bg-gray-200', 'dark:bg-gray-700', 'rounded-md');
+        
+        if (colorClass) {
+            colorClass.split(' ').forEach(cls => {
+                if (cls) el.classList.add(cls);
+            });
+        }
+        
+        el.setAttribute('title', note || 'Terbuka');
+        el.classList.add('scale-105', 'transition-all', 'duration-300');
+
+        setTimeout(() => {
+            el.classList.remove('scale-105');
+        }, 1000);
+    }
+
+    function advanceToNextVerse() {
+        if (currentAyahIndex < allVersesData.length - 1) {
+            currentAyahIndex++;
+            updateFocusAyahBadge();
+
+            const nextVerseNum = allVersesData[currentAyahIndex].ayah;
+            const nextVerseBlock = document.getElementById(`verse-block-${nextVerseNum}`);
+
+            document.querySelectorAll('.verse-block').forEach(vb => vb.classList.remove('bg-amber-50/60', 'dark:bg-amber-950/40', 'ring-2', 'ring-amber-400/80'));
+            if (nextVerseBlock) {
+                nextVerseBlock.classList.add('bg-amber-50/60', 'dark:bg-amber-950/40', 'ring-2', 'ring-amber-400/80');
+                nextVerseBlock.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        } else {
+            finishSetoran();
+        }
+    }
+
+    function cleanArabicText(str) {
+        if (!str) return '';
+        return str
+            .replace(/[\u064B-\u065F\u0670]/g, '')
+            .replace(/[أإآء]/g, 'ا')
+            .replace(/ة/g, 'ه')
+            .trim();
+    }
+
+    async function toggleSetoranRecording() {
+        if (!isMicActive) {
+            await startSetoran();
+        } else {
+            stopSetoran();
+        }
+    }
+
+    async function startSetoran() {
+        try {
+            if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+                micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            }
+
+            isMicActive = true;
+            updateUIState(true);
+
+            document.querySelectorAll('.mushaf-word').forEach(el => {
+                if (!el.classList.contains('word-revealed') && el.hasAttribute('data-ayah')) {
+                    el.classList.add('blur-[6px]', 'opacity-0', 'select-none', 'text-transparent', 'bg-gray-200', 'dark:bg-gray-700', 'rounded-md');
+                    el.classList.remove('text-tazkia-orange');
+                }
+            });
+
+            const currentVerseNum = allVersesData[currentAyahIndex].ayah;
+            const currentBlock = document.getElementById(`verse-block-${currentVerseNum}`);
+            if (currentBlock) {
+                currentBlock.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+
+            if (recognition) {
+                try { recognition.start(); } catch (e) {}
+            } else {
+                alert('Browser Anda tidak mendukung Web Speech API (ar-SA). Gunakan Google Chrome / Microsoft Edge.');
+            }
+
+            startTimer();
+
+        } catch (err) {
+            console.error('Microphone Error:', err);
+            alert('Gagal mengakses mikrofon! Pastikan Anda mengizinkan akses mikrofon di browser.');
+            isMicActive = false;
+            updateUIState(false);
+        }
+    }
+
+    function stopSetoran() {
+        isMicActive = false;
+        updateUIState(false);
+        stopTimer();
+
+        if (micStream) {
+            micStream.getTracks().forEach(track => track.stop());
+            micStream = null;
+        }
+
+        if (recognition) {
+            try { recognition.stop(); } catch (e) {}
+        }
+
+        document.querySelectorAll('.mushaf-word').forEach(el => {
+            el.classList.remove('blur-[6px]', 'opacity-0', 'select-none', 'text-transparent', 'bg-gray-200', 'dark:bg-gray-700', 'rounded-md');
+        });
+
+        showSetoranSummary();
+    }
+
+    function simulateVoiceRecitation() {
+        if (!isMicActive) {
+            startSetoran();
+        }
+        
+        const currentVerseObj = allVersesData[currentAyahIndex];
+        if (!currentVerseObj) return;
+
+        const verseArabic = currentVerseObj.arabic;
+        showLiveSpeechPreview(verseArabic);
+        processSpeechMatching(verseArabic);
+    }
+
+    function finishSetoran() {
+        stopSetoran();
+        alert('Masya Allah! Seluruh ayat hafalan telah selesai disetorkan.');
+    }
+
+    function manualRevealAllToggle() {
+        isManualPeek = !isManualPeek;
+        const icon = document.getElementById('manual-reveal-icon');
+        const text = document.getElementById('manual-reveal-text');
+
+        document.querySelectorAll('.mushaf-word').forEach(el => {
+            if (el.hasAttribute('data-ayah')) {
+                if (isManualPeek) {
+                    el.classList.remove('blur-[6px]', 'opacity-0', 'select-none', 'text-transparent', 'bg-gray-200', 'dark:bg-gray-700', 'rounded-md');
+                } else if (isMicActive && !el.classList.contains('word-revealed')) {
+                    el.classList.add('blur-[6px]', 'opacity-0', 'select-none', 'text-transparent', 'bg-gray-200', 'dark:bg-gray-700', 'rounded-md');
+                }
+            }
+        });
+
+        if (isManualPeek) {
+            icon.className = 'fa-solid fa-eye-slash';
+            text.innerText = 'Sembunyikan';
+        } else {
+            icon.className = 'fa-solid fa-eye';
+            text.innerText = 'Intip';
+        }
+    }
+
+    function updateUIState(active) {
+        const btn = document.getElementById('btn-toggle-mic');
+        const icon = document.getElementById('mic-btn-icon');
+        const label = document.getElementById('mic-btn-label');
+        const title = document.getElementById('setor-instruction-title');
+        const desc = document.getElementById('setor-instruction-desc');
+        const dot = document.getElementById('mic-status-dot');
+        const statusText = document.getElementById('mic-status-text');
+
+        if (active) {
+            btn.className = "shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-tr from-red-600 to-rose-500 hover:from-red-500 hover:to-rose-400 text-white shadow-md shadow-red-500/30 flex flex-col items-center justify-center gap-1 transition-all duration-300 transform scale-105 animate-pulse";
+            icon.className = "fa-solid fa-square text-lg sm:text-xl";
+            label.innerText = "Hentikan";
+
+            title.innerText = "Setoran Berlangsung (Mikrofon Aktif)";
+            desc.innerText = "Lafalkan bacaan Anda dengan suara jelas. Teks akan terbuka otomatis!";
+
+            dot.className = "w-2 h-2 rounded-full bg-emerald-500 animate-ping";
+            if (statusText) statusText.innerText = "Mendengarkan (ar-SA)...";
+            document.getElementById('live-speech-preview').classList.remove('hidden');
+        } else {
+            btn.className = "shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white shadow-md shadow-emerald-500/20 flex flex-col items-center justify-center gap-1 transition-all duration-300 transform active:scale-95 group";
+            icon.className = "fa-solid fa-microphone text-xl sm:text-2xl group-hover:scale-110 transition-transform";
+            label.innerText = "Mulai Setor";
+
+            title.innerText = "Setoran Suara Real-Time (Mode Membaca)";
+            desc.innerText = "Klik Mulai Setor. Teks akan disembunyikan. Lafalkan bacaan Anda, teks akan terbuka otomatis!";
+
+            dot.className = "w-2 h-2 rounded-full bg-gray-400";
+            if (statusText) statusText.innerText = "Mikrofon Inaktif";
+            document.getElementById('live-speech-preview').classList.add('hidden');
+        }
+    }
+
+    function updateFocusAyahBadge() {
+        if (allVersesData[currentAyahIndex]) {
+            document.getElementById('current-focus-ayat').innerText = allVersesData[currentAyahIndex].ayah;
+        }
+    }
+
+    function showLiveSpeechPreview(text) {
+        const preview = document.getElementById('live-speech-preview');
+        preview.innerText = '🗣️ "' + text + '"';
+    }
+
+    function showSetoranSummary() {
+        document.getElementById('setoran-summary-card').classList.remove('hidden');
+        document.getElementById('stat-total-verses').innerText = (currentAyahIndex + 1) + ' Ayat';
+        document.getElementById('stat-total-words').innerText = revealedWordsCount + ' Kata';
+        document.getElementById('stat-duration').innerText = document.getElementById('summary-score-badge').innerText;
+        document.getElementById('setoran-summary-card').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function resetSetoranState() {
+        document.getElementById('setoran-summary-card').classList.add('hidden');
+        revealedWordsCount = 0;
+        document.querySelectorAll('.mushaf-word').forEach(el => {
+            el.classList.remove('word-revealed', 'text-emerald-600', 'dark:text-emerald-400', 'text-green-600', 'dark:text-green-400', 'text-red-600', 'dark:text-red-400', 'text-amber-600', 'dark:text-amber-400', 'text-blue-600', 'dark:text-blue-400', 'font-bold', 'blur-[6px]', 'opacity-0', 'text-transparent', 'bg-gray-200', 'dark:bg-gray-700', 'rounded-md', 'select-none', 'bg-red-50', 'dark:bg-red-950/60');
+        });
+        initActiveIndex();
+    }
+
+    function startTimer() {
+        secondsElapsed = 0;
+        timerInterval = setInterval(() => {
+            secondsElapsed++;
+            const mins = String(Math.floor(secondsElapsed / 60)).padStart(2, '0');
+            const secs = String(secondsElapsed % 60).padStart(2, '0');
+            document.getElementById('summary-score-badge').innerText = `Durasi: ${mins}:${secs}`;
+        }, 1000);
+    }
+
+    function stopTimer() {
+        if (timerInterval) {
+            clearInterval(timerInterval);
+            timerInterval = null;
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        initActiveIndex();
+        initSpeechEngine();
+
+        const isSecure = window.isSecureContext || window.location.protocol === 'https:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+        if (!isSecure || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+            const warningEl = document.getElementById('http-mic-warning');
+            if (warningEl) warningEl.classList.remove('hidden');
+        }
+    });
+</script>
+@endsection

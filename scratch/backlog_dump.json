@@ -1,0 +1,1293 @@
+{
+  "Ringkasan": [
+    [
+      "",
+      "PRODUCT BACKLOG",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Aplikasi Al-Qur'an Tazkia — Platform Baca Qur'an, Hadist, Tajwid, Kuis & Gamifikasi, Jadwal Sholat, dan Donasi/Wakaf",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Disusun berdasarkan: prototype aplikasi (aplikasi_al_quran_tazkia.html & hadist.html) dan pola metodologi Backlog Aplikasi Bimbel Grase. Stack target: Laravel 13, PHP 8.5, PostgreSQL.",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Tanggal Dibuat",
+      "22 Agustus 2026",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Disusun Oleh",
+      "Claude (Cowork) untuk Pengguna",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Total Item Backlog",
+      "=COUNTA(Backlog!A2:A55)",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Stack Teknis",
+      "Laravel 13 · PHP 8.5 · PostgreSQL · Blade + Tailwind (Vite) + Alpine.js",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Ringkasan Prioritas (MoSCoW)",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Prioritas",
+      "Jumlah Item",
+      "Total Story Points",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Must",
+      "=COUNTIF(Backlog!F$2:F$55,B13)",
+      "=SUMIF(Backlog!F$2:F$55,B13,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Should",
+      "=COUNTIF(Backlog!F$2:F$55,B14)",
+      "=SUMIF(Backlog!F$2:F$55,B14,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Could",
+      "=COUNTIF(Backlog!F$2:F$55,B15)",
+      "=SUMIF(Backlog!F$2:F$55,B15,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Won't",
+      "=COUNTIF(Backlog!F$2:F$55,B16)",
+      "=SUMIF(Backlog!F$2:F$55,B16,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Ringkasan per Epic",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Epic",
+      "Jumlah Item",
+      "Total Story Points",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E1. Autentikasi & Landing (Home)",
+      "=COUNTIF(Backlog!B$2:B$55,B20)",
+      "=SUMIF(Backlog!B$2:B$55,B20,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E2. Direktori & Reader Al-Qur'an",
+      "=COUNTIF(Backlog!B$2:B$55,B21)",
+      "=SUMIF(Backlog!B$2:B$55,B21,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E3. Panduan Tajwid",
+      "=COUNTIF(Backlog!B$2:B$55,B22)",
+      "=SUMIF(Backlog!B$2:B$55,B22,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E4. Modul Hadist",
+      "=COUNTIF(Backlog!B$2:B$55,B23)",
+      "=SUMIF(Backlog!B$2:B$55,B23,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E5. Kuis & Gamifikasi",
+      "=COUNTIF(Backlog!B$2:B$55,B24)",
+      "=SUMIF(Backlog!B$2:B$55,B24,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E6. Jadwal Sholat",
+      "=COUNTIF(Backlog!B$2:B$55,B25)",
+      "=SUMIF(Backlog!B$2:B$55,B25,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E7. Donasi & Wakaf",
+      "=COUNTIF(Backlog!B$2:B$55,B26)",
+      "=SUMIF(Backlog!B$2:B$55,B26,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E8. Ekonomi Syariah (Ayat & Hadist Ekonomi)",
+      "=COUNTIF(Backlog!B$2:B$55,B27)",
+      "=SUMIF(Backlog!B$2:B$55,B27,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E9. Admin Console",
+      "=COUNTIF(Backlog!B$2:B$55,B28)",
+      "=SUMIF(Backlog!B$2:B$55,B28,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E10. Non-Fungsional, Keamanan & Infrastruktur",
+      "=COUNTIF(Backlog!B$2:B$55,B29)",
+      "=SUMIF(Backlog!B$2:B$55,B29,Backlog!G$2:G$55)",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Catatan Prioritas MoSCoW: Must = wajib ada (MVP), Should = penting namun bisa menyusul, Could = nilai tambah jika waktu memungkinkan, Won't = di luar cakupan Rilis 1.0.",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Catatan Sumber: Google Drive folder yang dibagikan tidak dapat diakses langsung oleh asisten (halaman dinamis/butuh sesi login), sehingga backlog ini disusun dari 2 file prototype yang diunggah (aplikasi_al_quran_tazkia.html & hadist.html). Jika ada dokumen SRS/BRD/SDD tambahan di folder tsb yang ingin disertakan, unggah langsung filenya agar backlog dapat disesuaikan/diperkaya.",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "Backlog": [
+    [
+      "ID",
+      "Epic",
+      "Modul/Komponen Teknis (Laravel)",
+      "User Story",
+      "Acceptance Criteria",
+      "Prioritas (MoSCoW)",
+      "Story Points",
+      "Rilis / Sprint",
+      "Referensi (Prototype/Sumber)",
+      "Status",
+      "AI Build Prompt"
+    ],
+    [
+      "BL-001",
+      "E1. Autentikasi & Landing (Home)",
+      "Migration: database/migrations/xxxx_create_users_table.php | Model: app/Models/User.php",
+      "Sebagai Tim Pengembang, saya perlu tabel users yang menyimpan data akun, peran (role), dan atribut gamifikasi dasar, agar seluruh modul lain (kuis, leaderboard, donasi) dapat merujuk ke satu identitas pengguna yang sama.",
+      "- Migration membuat tabel users dengan kolom: id, name, email (unique), password, role (enum: 'pengguna','admin', default 'pengguna'), avatar_url (nullable), xp_total (integer default 0), streak_count (integer default 0), last_active_at (timestamp nullable), email_verified_at, remember_token, timestamps.\n- Model User.php meng-extend Authenticatable, memakai HasFactory & Notifiable, $fillable sesuai kolom di atas.\n- Migration berhasil dijalankan (php artisan migrate) tanpa error di PostgreSQL 15+.",
+      "Must",
+      "3",
+      "Rilis 1 - Fondasi",
+      "Prototype: seluruh view (butuh akun); Skema Data: tabel users",
+      "To Do",
+      "Buat migration Laravel 13 `database/migrations/xxxx_xx_xx_000001_create_users_table.php` untuk PostgreSQL dengan kolom: id bigIncrements, name string, email string unique, password string, role string default 'pengguna' (gunakan check constraint atau enum via ->check()), avatar_url string nullable, xp_total integer default 0, streak_count integer default 0, last_active_at timestamp nullable, email_verified_at timestamp nullable, rememberToken(), timestamps(). Buat/EDIT `app/Models/User.php` extends Authenticatable, gunakan trait HasFactory, Notifiable; set $fillable = ['name','email','password','role','avatar_url','xp_total','streak_count','last_active_at']; $hidden = ['password','remember_token']. Jangan menambah kolom di luar daftar ini kecuali kolom bawaan Laravel (created_at, updated_at)."
+    ],
+    [
+      "BL-002",
+      "E1. Autentikasi & Landing (Home)",
+      "Controller: app/Http/Controllers/AuthController.php | Views: resources/views/auth/login.blade.php | Route: routes/web.php (GET/POST /login)",
+      "Sebagai Pengguna (Mahasiswa/Masyarakat), saya ingin login menggunakan email dan password, agar saya bisa mengakses fitur personalisasi (XP, riwayat tahfidz, bookmark, leaderboard).",
+      "- Halaman login.blade.php menampilkan form Email & Password dengan validasi required dan format email.\n- Kredensial salah menampilkan pesan error tanpa membuat sesi (session()->flash).\n- Login sukses redirect ke route 'home' dan menyimpan sesi user (Auth::login()).\n- Role admin & pengguna dibedakan melalui kolom users.role, dipakai untuk redirect (admin -> /admin/dashboard, pengguna -> /home).",
+      "Must",
+      "3",
+      "Rilis 1 - Fondasi",
+      "Prototype view-login; fungsi handleLogin() pada aplikasi_al_quran_tazkia.html",
+      "To Do",
+      "Implementasikan `AuthController@showLogin` (return view auth.login) dan `AuthController@login` (validasi request via Form Request `app/Http/Requests/LoginRequest.php`: email required|email, password required; panggil Auth::attempt(); jika gagal redirect back dengan withErrors('Email atau password salah'); jika sukses regenerate session lalu redirect berdasarkan auth()->user()->role ke route('home') atau route('admin.dashboard')). Buat view Blade `resources/views/auth/login.blade.php` mereplikasi tampilan View Login pada prototype (logo Tazkia, warna navy #132c5a & orange #f37021, font Inter). Daftarkan route di routes/web.php: Route::get('/login',[AuthController::class,'showLogin'])->name('login'); Route::post('/login',[AuthController::class,'login']);."
+    ],
+    [
+      "BL-003",
+      "E1. Autentikasi & Landing (Home)",
+      "Controller: app/Http/Controllers/AuthController.php | Views: resources/views/auth/register.blade.php | Route: routes/web.php (GET/POST /register)",
+      "Sebagai Calon Pengguna, saya ingin mendaftar akun baru dengan nama, email, dan password, agar saya bisa mulai menyimpan progres belajar Al-Qur'an dan Hadist saya.",
+      "- Form register.blade.php memuat Nama, Email, Password, Konfirmasi Password dengan validasi required, email unique, password min 8 karakter & confirmed.\n- Setelah submit sukses, sistem membuat baris baru di tabel users dengan role default 'pengguna', xp_total=0, streak_count=0.\n- Sistem otomatis login (Auth::login) dan redirect ke halaman Home.\n- Password disimpan ter-hash (Hash::make).",
+      "Must",
+      "3",
+      "Rilis 1 - Fondasi",
+      "Prototype view-register; fungsi handleRegister()",
+      "To Do",
+      "Implementasikan `AuthController@showRegister` dan `AuthController@register` menggunakan Form Request `app/Http/Requests/RegisterRequest.php` (name required|string|max:255, email required|email|unique:users,email, password required|min:8|confirmed). Pada method register: User::create([...,'password'=>Hash::make($request->password),'role'=>'pengguna']), Auth::login($user), redirect()->route('home')->with('success','Pendaftaran berhasil!'). Buat view `resources/views/auth/register.blade.php` sesuai layout View Register pada prototype."
+    ],
+    [
+      "BL-004",
+      "E1. Autentikasi & Landing (Home)",
+      "Middleware: app/Http/Middleware/EnsureUserIsAdmin.php | Controller: app/Http/Controllers/AuthController.php@logout",
+      "Sebagai Pengguna yang sudah login, saya ingin bisa logout dengan aman dan sistem membatasi akses halaman Admin hanya untuk role admin, agar data platform tetap aman.",
+      "- Tombol Logout memanggil route POST /logout yang menjalankan Auth::logout(), invalidate session, dan regenerate CSRF token.\n- Middleware `admin` diterapkan pada seluruh route grup /admin/* dan mengembalikan HTTP 403 (halaman error kustom) jika role bukan 'admin'.\n- Percobaan mengakses /admin/* tanpa login otomatis redirect ke /login.",
+      "Must",
+      "3",
+      "Rilis 1 - Fondasi",
+      "Prototype handleLogout(), toggleAdminSidebar()",
+      "To Do",
+      "Buat middleware `php artisan make:middleware EnsureUserIsAdmin` di `app/Http/Middleware/EnsureUserIsAdmin.php` yang mengecek `auth()->check() && auth()->user()->role === 'admin'`, jika tidak maka abort(403). Daftarkan alias 'admin' di `bootstrap/app.php` (Laravel 13 middleware registration) dan bungkus seluruh route admin dengan Route::middleware(['auth','admin'])->prefix('admin')->name('admin.')->group(...). Tambahkan `AuthController@logout` yang memanggil Auth::logout(), $request->session()->invalidate(), $request->session()->regenerateToken(), redirect('/')."
+    ],
+    [
+      "BL-005",
+      "E1. Autentikasi & Landing (Home)",
+      "View: resources/views/home.blade.php | Controller: app/Http/Controllers/HomeController.php | Route: routes/web.php (GET /home)",
+      "Sebagai Pengguna, saya ingin melihat halaman Home berisi sapaan personal, ringkasan XP/streak, menu Discovery (Al-Qur'an, Hadist, Tajwid, Kuis, Jadwal Sholat, Donasi, Ekonomi), Qori murottal, dan artikel islami, agar saya punya satu pintu masuk ke semua fitur.",
+      "- Halaman menampilkan sapaan 'Assalamu'alaikum, {nama pengguna}' dan badge XP + streak dari kolom users.xp_total/streak_count.\n- Grid menu 'Discovery' menautkan ke masing-masing route modul (Qur'an, Hadist, Tajwid, Kuis, Jadwal Sholat, Donasi, Ekonomi).\n- Card 'Terakhir Dibaca' tampil jika ada baris reading_progress milik user; jika belum ada, card disembunyikan.\n- Baris profil Qori (murottal) & artikel islami tampil dari tabel qori_profiles dan articles.\n- Tampilan responsif mobile & desktop mengikuti prototype (Go Ngaji style).",
+      "Must",
+      "5",
+      "Rilis 1 - Fondasi",
+      "Prototype view-home (Discovery grid, Qori row, Artikel section)",
+      "To Do",
+      "Buat `HomeController@index` yang meng-query: auth()->user() untuk sapaan & XP/streak, ReadingProgress::where('user_id',auth()->id())->latest()->first() untuk card Terakhir Dibaca, QoriProfile::all() untuk baris Murottal, Article::latest()->take(4)->get() untuk Artikel Islami. Return view('home', compact(...)). Buat Blade `resources/views/home.blade.php` mereplikasi struktur View Home pada prototype (Greeting Card, Discovery menu grid dengan Blade @foreach ke route masing-masing modul, Qori Profiles row, Artikel Islami cards, Banner Donasi). Gunakan Tailwind config identik dengan prototype (warna tazkia-navy #132c5a, tazkia-orange #f37021, font Inter/Amiri)."
+    ],
+    [
+      "BL-006",
+      "E2. Direktori & Reader Al-Qur'an",
+      "Migrations: create_surahs_table.php, create_ayats_table.php, create_ayat_kata_table.php | Models: Surah.php, Ayat.php, AyatKata.php",
+      "Sebagai Tim Pengembang, saya perlu skema database Al-Qur'an (surah, ayat, kata per-ayat) tersimpan di PostgreSQL, agar seluruh 114 surah dan 6.236 ayat dapat ditampilkan secara terstruktur di Direktori dan Reader.",
+      "- Tabel surahs: id, nomor (unique 1-114), nama_arab, nama_latin, arti, jumlah_ayat, tempat_turun (enum Makkiyah/Madaniyah), deskripsi.\n- Tabel ayats: id, surah_id (FK), nomor_ayat, teks_arab, teks_latin, teks_terjemah, juz, halaman (nomor mushaf), audio_url, timestamps; unique(surah_id, nomor_ayat).\n- Tabel ayat_kata: id, ayat_id (FK), urutan, kata_arab, arti_kata — untuk fitur dropdown terjemah per-kata.\n- Foreign key ayats.surah_id -> surahs.id (onDelete cascade); ayat_kata.ayat_id -> ayats.id (onDelete cascade).",
+      "Must",
+      "5",
+      "Rilis 1 - Fondasi",
+      "Prototype view-quran-directory & view-quran-page; toggleWordDropdown()",
+      "To Do",
+      "Buat 3 migration berurutan: `database/migrations/xxxx_create_surahs_table.php` (id, unsignedSmallInteger('nomor')->unique(), string('nama_arab'), string('nama_latin'), string('arti'), unsignedSmallInteger('jumlah_ayat'), string('tempat_turun'), text('deskripsi')->nullable(), timestamps()); `xxxx_create_ayats_table.php` (id, foreignId('surah_id')->constrained('surahs')->cascadeOnDelete(), unsignedSmallInteger('nomor_ayat'), text('teks_arab'), text('teks_latin')->nullable(), text('teks_terjemah'), unsignedTinyInteger('juz'), unsignedSmallInteger('halaman'), string('audio_url')->nullable(), timestamps(), unique(['surah_id','nomor_ayat'])); `xxxx_create_ayat_kata_table.php` (id, foreignId('ayat_id')->constrained('ayats')->cascadeOnDelete(), unsignedSmallInteger('urutan'), string('kata_arab'), string('arti_kata'), timestamps()). Buat model Surah.php (hasMany Ayat), Ayat.php (belongsTo Surah, hasMany AyatKata), AyatKata.php (belongsTo Ayat) dengan $fillable sesuai kolom. Jangan menambah kolom di luar daftar ini."
+    ],
+    [
+      "BL-007",
+      "E2. Direktori & Reader Al-Qur'an",
+      "Seeder: database/seeders/QuranSeeder.php | Command: php artisan db:seed --class=QuranSeeder",
+      "Sebagai Tim Pengembang, saya perlu men-seed data 114 surah dan seluruh ayat (teks Arab, latin, terjemah) ke database, agar aplikasi punya konten Al-Qur'an lengkap tanpa input manual satu per satu.",
+      "- QuranSeeder membaca data dari file JSON/CSV sumber terbuka (mis. hasil ekspor data Qur'an yang sudah dimiliki tim) dan melakukan bulk insert ke tabel surahs, ayats, ayat_kata menggunakan DB::table()->insert() chunk per 500 baris agar efisien.\n- Setelah seeding, jumlah baris surahs = 114 dan jumlah ayats sesuai total ayat per surah (kolom jumlah_ayat konsisten dengan COUNT(ayats)).\n- Seeder idempotent: bisa dijalankan ulang tanpa duplikasi (gunakan upsert atau truncate sebelum insert pada environment non-produksi).",
+      "Must",
+      "5",
+      "Rilis 1 - Fondasi",
+      "Data sumber Al-Qur'an (file referensi tim, di luar prototype HTML)",
+      "To Do",
+      "Buat `database/seeders/QuranSeeder.php` yang membaca file data Al-Qur'an (mis. storage/app/seed-data/quran.json — sediakan placeholder struktur { surahs: [...], ayats: [...] }) lalu melakukan `Surah::insert()` dan `Ayat::query()->insert()` secara chunked (500 baris/batch) di dalam DB::transaction(). Sertakan opsi `--fresh` di comment untuk truncate tabel sebelum insert saat re-seed. Tambahkan pemanggilan QuranSeeder di `database/seeders/DatabaseSeeder.php`. CATATAN: tugas ini HANYA membangun mekanisme import; sumber data teks Qur'an wajib disediakan tim (berlisensi/berizin), Claude Code tidak boleh mengarang teks ayat."
+    ],
+    [
+      "BL-008",
+      "E2. Direktori & Reader Al-Qur'an",
+      "Controller: app/Http/Controllers/QuranController.php@direktori | View: resources/views/quran/direktori.blade.php | Route: /quran",
+      "Sebagai Pengguna, saya ingin membuka Direktori Al-Qur'an dan berpindah tab antara daftar Surah, Juz, dan Halaman (Mushaf), agar saya bisa mencari bacaan dengan cara yang paling nyaman bagi saya.",
+      "- Halaman menampilkan 3 tab: Surah, Juz, Halaman — masing-masing me-render daftar dari query berbeda (Surah::all(), grouping ayat per juz, grouping ayat per halaman).\n- Kolom pencarian memfilter daftar Surah berdasarkan nama_latin/nama_arab secara live (tanpa reload, via Alpine.js/fetch AJAX).\n- Klik salah satu item (surah/juz/halaman) menavigasi ke Reader pada posisi yang sesuai (route quran.reader dengan parameter surah & ayat awal).",
+      "Must",
+      "5",
+      "Rilis 1 - Fondasi",
+      "Prototype view-quran-directory; renderSurahList(), renderJuzList(), renderHalamanList(), filterDirectory()",
+      "To Do",
+      "Implementasikan `QuranController@direktori` yang mengembalikan Surah::orderBy('nomor')->get() untuk tab Surah, serta agregasi juz (1-30) dan halaman mushaf (1-604) untuk tab lain. Buat endpoint AJAX ringan `QuranController@searchSurah(Request $request)` (return JSON hasil filter nama_latin/nama_arab like %q%) yang dipanggil dari Alpine.js x-data pada view. Buat Blade `resources/views/quran/direktori.blade.php` dengan 3 tab (Alpine.js x-show) meniru struktur tab Surah/Juz/Halaman pada prototype, termasuk search bar sticky di atas. Daftarkan route: Route::get('/quran',[QuranController::class,'direktori'])->name('quran.direktori'); Route::get('/quran/search',[QuranController::class,'searchSurah'])->name('quran.search');."
+    ],
+    [
+      "BL-009",
+      "E2. Direktori & Reader Al-Qur'an",
+      "Controller: app/Http/Controllers/QuranController.php@reader | View: resources/views/quran/reader.blade.php | Route: /quran/{surah}/{ayat?}",
+      "Sebagai Pengguna, saya ingin membuka halaman Reader Al-Qur'an dengan dropdown navigasi Surah/Ayat/Halaman, agar saya bisa berpindah bacaan dengan cepat tanpa kembali ke Direktori.",
+      "- Halaman Reader menampilkan header nama surah (Arab+Latin), deskripsi (Makkiyah/Madaniyah, jumlah ayat), dan label Juz/Hizb aktif.\n- 3 dropdown (Surah, Ayat, Halaman) masing-masing memuat daftar lengkap dan saat dipilih melakukan navigasi (Livewire/Alpine + route) ke ayat yang dituju tanpa full page reload.\n- Ayat ditampilkan berurutan sesuai nomor_ayat, teks Arab tampil dengan font Amiri ukuran besar (dir=rtl).\n- Query N+1 dihindari (eager load surah.ayats atau pagination per halaman mushaf).",
+      "Must",
+      "8",
+      "Rilis 1 - Fondasi",
+      "Prototype view-quran-page; toggleReaderSurahDropdown(), renderReaderPage()",
+      "To Do",
+      "Implementasikan `QuranController@reader(Surah $surah, ?int $ayat = 1)` yang eager-load ayat: `$surah->load(['ayats' => fn($q)=>$q->orderBy('nomor_ayat')])`, serta daftar seluruh Surah::select('id','nomor','nama_latin')->get() untuk dropdown. Return view('quran.reader', compact('surah','ayat')). Buat Blade `resources/views/quran/reader.blade.php` mereplikasi struktur Reader pada prototype: 3 tombol dropdown (Surah/Ayat/Halaman) dengan Alpine.js x-data untuk toggle & search-in-dropdown, header surah (nama arab font-arabic besar, nama latin, deskripsi), container ayat @foreach($surah->ayats as $a) menampilkan teks_arab (dir=rtl, font Amiri) dan teks_terjemah. Gunakan route model binding Surah agar URL berbentuk /quran/{surah}/{ayat?}."
+    ],
+    [
+      "BL-010",
+      "E2. Direktori & Reader Al-Qur'an",
+      "Views: resources/views/quran/partials/toggle-terjemah.blade.php | JS: resources/js/quran-reader.js (Alpine component)",
+      "Sebagai Pengguna, saya ingin beralih tampilan antara mode 'Arab saja' dan 'Arab + Terjemah', agar saya bisa fokus menghafal atau memahami arti sesuai kebutuhan saya.",
+      "- Tombol toggle 'Arab' dan 'Terjemah' pada halaman Reader mengubah visibilitas blok terjemah tanpa reload halaman (client-side, Alpine.js x-show).\n- Pilihan mode terakhir disimpan di localStorage browser agar tetap konsisten saat pengguna membuka ayat lain dalam sesi yang sama.\n- Perubahan mode tidak menghapus posisi scroll pengguna secara tiba-tiba.",
+      "Should",
+      "3",
+      "Rilis 2 - Reader Lanjutan",
+      "Prototype setMembacaLang(), btn-lang-arab, btn-lang-terjemah",
+      "To Do",
+      "Buat Alpine.js component pada `resources/js/quran-reader.js` dengan state `bacaMode` ('arab'|'terjemah'|'keduanya') tersimpan ke localStorage key 'tazkia_baca_mode'. Tambahkan dua tombol pada `resources/views/quran/reader.blade.php` (id btn-lang-arab, btn-lang-terjemah) yang memanggil Alpine method setMembacaLang(mode) untuk toggle class hidden pada blok teks_terjemah setiap ayat. Pastikan state ini murni client-side (tidak perlu tersimpan ke database)."
+    ],
+    [
+      "BL-011",
+      "E2. Direktori & Reader Al-Qur'an",
+      "Migration: create_tajwid_rules_table.php (relasi) | View partial: resources/views/quran/partials/tajwid-highlight.blade.php",
+      "Sebagai Pengguna yang sedang belajar tajwid, saya ingin mengaktifkan highlight warna hukum tajwid pada teks ayat yang sedang dibaca, agar saya bisa langsung melihat penerapan aturan tajwid pada ayat nyata.",
+      "- Tombol 'Tajwid' pada Reader mengaktifkan/menonaktifkan class highlight berwarna per kategori hukum tajwid (mis. Idgham, Ikhfa, Qalqalah) pada teks ayat aktif.\n- Warna highlight konsisten dengan legenda pada halaman Panduan Tajwid (E3).\n- Fitur ini hanya berlaku untuk ayat yang sudah memiliki data anotasi tajwid; ayat tanpa anotasi menampilkan teks polos tanpa error.",
+      "Could",
+      "5",
+      "Rilis 3 - Penyempurnaan",
+      "Prototype toggleTajwid()",
+      "To Do",
+      "Tambahkan kolom nullable `anotasi_tajwid` (json) pada tabel ayats melalui migration tambahan `xxxx_add_anotasi_tajwid_to_ayats_table.php` untuk menyimpan rentang karakter & kategori hukum tajwid per ayat. Buat partial Blade `resources/views/quran/partials/tajwid-highlight.blade.php` yang menerima teks_arab + anotasi_tajwid, lalu merender <span> berwarna sesuai kategori (map warna disamakan dengan TajwidRule::pluck('kategori','warna') dari E3). Tambahkan tombol toggle di reader.blade.php yang men-switch class 'tajwid-aktif' via Alpine.js. Jika anotasi_tajwid null, tampilkan teks_arab apa adanya tanpa highlight."
+    ],
+    [
+      "BL-012",
+      "E2. Direktori & Reader Al-Qur'an",
+      "Migration: create_ayat_kata_table.php (sudah ada) | Endpoint: routes/api.php GET /api/ayat/{ayat}/kata",
+      "Sebagai Pengguna, saya ingin menekan sebuah kata dalam ayat Arab dan melihat arti kata tersebut dalam dropdown kecil, agar saya bisa memahami makna Al-Qur'an secara kata per kata (mufradat).",
+      "- Setiap kata pada teks_arab dirender sebagai elemen terpisah (span per kata) yang dapat diklik.\n- Klik kata memunculkan tooltip/dropdown kecil berisi arti_kata dari tabel ayat_kata.\n- Jika data ayat_kata untuk ayat tersebut belum tersedia, tooltip menampilkan pesan 'Arti kata belum tersedia' alih-alih error.",
+      "Should",
+      "5",
+      "Rilis 2 - Reader Lanjutan",
+      "Prototype toggleWordDropdown()",
+      "To Do",
+      "Buat endpoint API `routes/api.php`: Route::get('/ayat/{ayat}/kata',[App\\Http\\Controllers\\Api\\AyatKataController::class,'index']) yang mengembalikan JSON AyatKata::where('ayat_id',$ayat->id)->orderBy('urutan')->get(['urutan','kata_arab','arti_kata']). Pada `resources/views/quran/reader.blade.php`, render teks_arab per kata (split di server melalui accessor Ayat::getKataArrayAttribute() atau di Blade @foreach(explode(' ',$a->teks_arab) as $i => $kata)) dengan atribut data-urutan, lalu tambahkan Alpine.js untuk fetch endpoint di atas dan menampilkan dropdown arti kata saat kata diklik (toggleWordDropdown pattern pada prototype)."
+    ],
+    [
+      "BL-013",
+      "E2. Direktori & Reader Al-Qur'an",
+      "Migration: create_bookmarks_table.php, create_reading_progress_table.php | Models: Bookmark.php, ReadingProgress.php | Controller: app/Http/Controllers/BookmarkController.php",
+      "Sebagai Pengguna, saya ingin menyimpan ayat favorit (bookmark) dan sistem otomatis mencatat posisi terakhir saya membaca, agar saya bisa melanjutkan bacaan dari titik terakhir tanpa mencari ulang.",
+      "- Tabel bookmarks (user_id, ayat_id, catatan nullable, timestamps) & reading_progress (user_id unique, ayat_id, timestamps) tersedia di database.\n- Tombol 'Simpan Ayat' pada Reader menyimpan/menghapus baris di bookmarks (toggle, tanpa duplikasi berkat unique(user_id, ayat_id)).\n- Setiap kali pengguna membuka sebuah ayat, sistem melakukan upsert ke reading_progress dengan ayat_id terbaru.\n- Card 'Terakhir Dibaca' di Home (E1) menarik data dari reading_progress ini.",
+      "Should",
+      "5",
+      "Rilis 2 - Reader Lanjutan",
+      "Prototype 'Card Terakhir Dibaca (Auth Only)'",
+      "To Do",
+      "Buat migration `create_bookmarks_table.php` (id, foreignId('user_id')->constrained()->cascadeOnDelete(), foreignId('ayat_id')->constrained()->cascadeOnDelete(), text('catatan')->nullable(), timestamps(), unique(['user_id','ayat_id'])) dan `create_reading_progress_table.php` (id, foreignId('user_id')->unique()->constrained()->cascadeOnDelete(), foreignId('ayat_id')->constrained(), timestamps()). Buat Model Bookmark.php & ReadingProgress.php. Implementasikan `BookmarkController@toggle(Ayat $ayat)` (Bookmark::firstOrCreate/delete berdasar auth()->id()) dipanggil via route POST /ayat/{ayat}/bookmark, dan middleware/observer pada QuranController@reader yang memanggil `ReadingProgress::updateOrCreate(['user_id'=>auth()->id()],['ayat_id'=>$ayat->id])` setiap kali reader dibuka oleh user yang login."
+    ],
+    [
+      "BL-014",
+      "E2. Direktori & Reader Al-Qur'an",
+      "Modal Blade: resources/views/quran/partials/settings-modal.blade.php, share-modal.blade.php",
+      "Sebagai Pengguna, saya ingin membuka modal Pengaturan (ukuran font, mode gelap) dan modal Bagikan Ayat, agar pengalaman membaca lebih nyaman dan saya bisa membagikan ayat favorit ke orang lain.",
+      "- Modal Settings berisi slider ukuran font teks Arab/terjemah dan toggle dark mode; perubahan diterapkan langsung (client-side, disimpan di localStorage).\n- Modal Share menampilkan cuplikan ayat (nomor surah:ayat, teks terjemah singkat) dan tombol salin tautan/teks.\n- Kedua modal dapat ditutup melalui tombol close maupun klik di luar area modal (backdrop).",
+      "Could",
+      "3",
+      "Rilis 3 - Penyempurnaan",
+      "Prototype openSettingsModal(), openShareModal(), closeShareModal()",
+      "To Do",
+      "Buat 2 partial Blade: `settings-modal.blade.php` (slider font-size via Alpine.js x-model tersimpan ke localStorage 'tazkia_font_size', toggle dark mode memanggil fungsi global toggleDarkMode() yang men-set class 'dark' pada <html> dan localStorage 'tazkia_theme') dan `share-modal.blade.php` (menerima prop ayat, menampilkan teks ringkas & tombol 'Salin' yang memakai navigator.clipboard.writeText()). Sertakan kedua partial ini di reader.blade.php dengan trigger tombol openSettingsModal()/openShareModal() dan penutupan via klik backdrop (x-show + @click.outside)."
+    ],
+    [
+      "BL-015",
+      "E2. Direktori & Reader Al-Qur'an",
+      "Migration: create_qori_profiles_table.php | Model: QoriProfile.php | Player: resources/js/audio-player.js",
+      "Sebagai Pengguna, saya ingin memilih salah satu Qori (Syaikh) untuk mendengarkan murottal ayat yang sedang dibuka, agar saya bisa belajar tahsin dari bacaan yang benar.",
+      "- Tabel qori_profiles (nama, foto_url, deskripsi) sudah tersedia dan minimal berisi 5 profil sesuai daftar pada Home (mis. Mishari Rashid, Abdul Basit, Sudais, Al-Ghamdi, Al-Hudhaify — ditentukan oleh tim, bukan hasil karangan AI).\n- Klik salah satu profil Qori pada Reader memutar audio_url milik ayat aktif menggunakan pemutar audio Qori tersebut (jika tersedia); jika audio belum ada, tampil pesan 'Murottal belum tersedia untuk Qori ini'.\n- Kontrol player standar (play/pause/ulangi) tersedia untuk mendukung fitur pengulangan ayat (bantu hafalan/Tahfidz).",
+      "Could",
+      "5",
+      "Rilis 3 - Penyempurnaan",
+      "Prototype 'Dengarkan Murottal' Qori Profiles Row",
+      "To Do",
+      "Buat migration `create_qori_profiles_table.php` (id, string('nama'), string('foto_url')->nullable(), string('kode')->nullable(), timestamps()) dan Model QoriProfile.php. Buat komponen JS `resources/js/audio-player.js` (native HTML5 <audio>) yang menerima audio_url per kombinasi ayat+qori (tambahkan kolom json 'audio_per_qori' pada tabel ayats via migration tambahan bila diperlukan, atau tabel pivot ayat_qori_audio jika sumber audio disimpan terpisah per Qori) dan menyediakan method play(), pause(), repeat(n). Tampilkan baris profil Qori pada home.blade.php & reader.blade.php meniru 'Dengarkan Murottal' pada prototype. CATATAN: berkas audio murottal wajib disediakan/berlisensi oleh tim, bukan hasil generate AI."
+    ],
+    [
+      "BL-016",
+      "E3. Panduan Tajwid",
+      "Migration: create_tajwid_rules_table.php | Model: TajwidRule.php | Seeder: TajwidSeeder.php",
+      "Sebagai Tim Pengembang, saya perlu tabel referensi hukum-hukum tajwid (kategori, nama hukum, deskripsi, warna badge), agar konten Panduan Tajwid dan highlight pada Reader (E2) memiliki satu sumber data yang konsisten.",
+      "- Tabel tajwid_rules: id, kategori (mis. 'Nun Sukun & Tanwin','Mim Sukun','Idgham','Mad','Qalqalah'), nama_hukum, deskripsi, warna_badge (hex), urutan, timestamps.\n- TajwidSeeder mengisi minimal 5 kategori sesuai daftar yang sudah didefinisikan tim/prototype (Izhar, Idgham Bighunnah, Idgham Bilaghunnah, Iqlab, Ikhfa Hakiki, Ikhfa Syafawi, Idgham Mimi, Izhar Syafawi, Idgham Mutamathilain, Idgham Mutajanisain, Idgham Mutaqaribain, dll).\n- Data terurut menggunakan kolom urutan agar tampil rapi di halaman Panduan Tajwid.",
+      "Must",
+      "3",
+      "Rilis 1 - Fondasi",
+      "Prototype view-tajwid (Hukum Idgham, Nun Sukun, Mim Sukun)",
+      "To Do",
+      "Buat migration `create_tajwid_rules_table.php` (id, string('kategori'), string('nama_hukum'), text('deskripsi'), string('warna_badge',7)->default('#132c5a'), unsignedSmallInteger('urutan')->default(0), timestamps()). Buat Model TajwidRule.php ($fillable sesuai kolom). Buat `database/seeders/TajwidSeeder.php` yang meng-insert baris untuk kategori 'Nun Sukun & Tanwin' (Izhar, Idgham Bighunnah, Idgham Bilaghunnah, Iqlab, Ikhfa Hakiki), 'Mim Sukun' (Ikhfa Syafawi, Idgham Mimi/Mutamathilain, Izhar Syafawi), dan 'Idgham' (Idgham Mutamathilain, Idgham Mutajanisain, Idgham Mutaqaribain) — deskripsi disesuaikan tim, bukan kutipan langsung dari sumber berhak cipta. Daftarkan seeder di DatabaseSeeder.php."
+    ],
+    [
+      "BL-017",
+      "E3. Panduan Tajwid",
+      "Controller: app/Http/Controllers/TajwidController.php | View: resources/views/tajwid/index.blade.php | Route: /tajwid",
+      "Sebagai Pengguna, saya ingin membuka halaman Panduan Tajwid yang mengelompokkan hukum-hukum bacaan per kategori, agar saya bisa belajar tajwid secara terstruktur sebelum mempraktikkannya di Reader.",
+      "- Halaman menampilkan daftar kategori (Nun Sukun & Tanwin, Mim Sukun, Idgham, dst.) masing-masing berisi daftar hukum & deskripsi singkat, diambil dari tabel tajwid_rules.\n- Setiap kategori memakai badge warna sesuai kolom warna_badge, konsisten dengan highlight pada Reader (E2).\n- Halaman dapat diakses tanpa login (guest) maupun setelah login.",
+      "Must",
+      "3",
+      "Rilis 1 - Fondasi",
+      "Prototype view-tajwid",
+      "To Do",
+      "Implementasikan `TajwidController@index` yang mengambil `TajwidRule::orderBy('kategori')->orderBy('urutan')->get()->groupBy('kategori')`. Buat Blade `resources/views/tajwid/index.blade.php` mereplikasi struktur View Tajwid pada prototype: heading 'Panduan Tajwid', lalu @foreach($grouped as $kategori => $rules) render section per kategori dengan daftar hukum & badge warna (style inline background-color: {{ $rule->warna_badge }}). Daftarkan route: Route::get('/tajwid',[TajwidController::class,'index'])->name('tajwid.index');."
+    ],
+    [
+      "BL-018",
+      "E3. Panduan Tajwid",
+      "Controller: app/Http/Controllers/Admin/TajwidAdminController.php | Views: resources/views/admin/tajwid/index.blade.php, form.blade.php",
+      "Sebagai Admin, saya ingin mengelola (tambah/ubah/hapus) daftar hukum tajwid melalui Admin Console, agar konten Panduan Tajwid dapat diperbarui tanpa perlu mengubah kode program.",
+      "- Tabel data hukum tajwid tampil di Admin dengan kolom Kategori, Nama Hukum, Urutan, dan tombol Aksi (Ubah/Hapus).\n- Form tambah/ubah memvalidasi kategori & nama_hukum wajib diisi, warna_badge berformat hex valid.\n- Hapus menampilkan konfirmasi (modal) sebelum benar-benar menghapus baris di database.\n- Perubahan langsung tercermin di halaman publik Panduan Tajwid (E3-2) tanpa perlu deploy ulang.",
+      "Should",
+      "5",
+      "Rilis 3 - Admin Lanjutan",
+      "Prototype admin-tajwid tab (Kelola Tajwid)",
+      "To Do",
+      "Implementasikan resource controller `Admin/TajwidAdminController` (index, create, store, edit, update, destroy) dengan Form Request `TajwidRuleRequest` (kategori required|string, nama_hukum required|string, deskripsi required|string, warna_badge required|regex:/^#[0-9A-Fa-f]{6}$/). Buat view `resources/views/admin/tajwid/index.blade.php` (tabel + tombol Tambah) dan `form.blade.php` (dipakai bersama create/edit) sesuai gaya Admin Console pada prototype (sidebar navy, tombol orange). Route: Route::resource('tajwid', TajwidAdminController::class) di dalam group prefix admin/middleware admin. Tambahkan modal konfirmasi hapus (Alpine.js) sebelum submit form DELETE."
+    ],
+    [
+      "BL-019",
+      "E4. Modul Hadist",
+      "Migrations: create_hadith_books_table.php, create_hadith_themes_table.php, create_hadith_status_table.php, create_hadiths_table.php | Models: HadithBook.php, HadithTheme.php, HadithStatus.php, Hadith.php",
+      "Sebagai Tim Pengembang, saya perlu skema database Hadist (kitab, tema, kedudukan, dan isi hadist) agar modul Hadist dapat menampilkan data terstruktur sesuai 3 tab pada prototype (Buku Hadits, Tema, Kedudukan).",
+      "- Tabel hadith_books: id, nama, nama_arab, penulis, jumlah_hadits, urutan.\n- Tabel hadith_themes: id, nama_tema, deskripsi, urutan.\n- Tabel hadith_status: id, nama_status (mis. Shahih/Hasan/Dhaif), deskripsi, warna_badge.\n- Tabel hadiths: id, hadith_book_id (FK), hadith_theme_id (FK nullable), hadith_status_id (FK), nomor_hadits, teks_arab, teks_terjemah, perawi, timestamps.\n- Seluruh foreign key mengarah dengan onDelete yang aman (restrict/nullOnDelete sesuai relasi).",
+      "Must",
+      "5",
+      "Rilis 1 - Fondasi",
+      "Prototype hadist.html view-hadist (tab Buku/Tema/Kedudukan)",
+      "To Do",
+      "Buat 4 migration: `create_hadith_books_table.php` (id, string('nama'), string('nama_arab')->nullable(), string('penulis'), unsignedInteger('jumlah_hadits')->default(0), unsignedSmallInteger('urutan')->default(0), timestamps()); `create_hadith_themes_table.php` (id, string('nama_tema'), text('deskripsi')->nullable(), unsignedSmallInteger('urutan')->default(0), timestamps()); `create_hadith_status_table.php` (id, string('nama_status'), text('deskripsi')->nullable(), string('warna_badge',7)->default('#2e7d32'), timestamps()); `create_hadiths_table.php` (id, foreignId('hadith_book_id')->constrained('hadith_books')->restrictOnDelete(), foreignId('hadith_theme_id')->nullable()->constrained('hadith_themes')->nullOnDelete(), foreignId('hadith_status_id')->constrained('hadith_status')->restrictOnDelete(), unsignedInteger('nomor_hadits'), text('teks_arab'), text('teks_terjemah'), string('perawi')->nullable(), timestamps()). Buat 4 model dengan relasi belongsTo/hasMany sesuai FK di atas."
+    ],
+    [
+      "BL-020",
+      "E4. Modul Hadist",
+      "Seeder: database/seeders/HadithSeeder.php",
+      "Sebagai Tim Pengembang, saya perlu men-seed 9 kitab hadits utama (Bukhari, Muslim, Tirmidzi, Abu Dawud, Nasa'i, dst.) beserta daftar tema dan kedudukan hadits, agar tab 'Buku Hadits' dan 'Tema' pada modul Hadist langsung terisi data awal.",
+      "- Seeder mengisi hadith_books minimal 9 baris (nama & nama_arab kitab sesuai daftar yang sudah ada di prototype: Shahih Bukhari, Shahih Muslim, Sunan Tirmidzi, Sunan Abu Dawud, Sunan Nasa'i, dan kitab lain yang ditentukan tim).\n- Seeder mengisi hadith_themes (mis. Iman, Ilmu, Umat Terdahulu, dan tema lain sesuai kebutuhan tim).\n- Seeder mengisi hadith_status minimal 3 baris (Shahih, Hasan, Dhaif) dengan warna badge berbeda.\n- Seeder dapat dijalankan ulang tanpa duplikasi data (cek exists sebelum insert).",
+      "Must",
+      "3",
+      "Rilis 1 - Fondasi",
+      "Prototype hadist.html 'List Buku' & 'List Tema'",
+      "To Do",
+      "Buat `database/seeders/HadithSeeder.php` yang melakukan `HadithBook::firstOrCreate(['nama'=>'Shahih Bukhari'], ['nama_arab'=>'صحيح البخاري','penulis'=>'Imam Bukhari'])` dan sejenisnya untuk 9 kitab yang ditentukan tim, `HadithTheme::firstOrCreate(['nama_tema'=>'Iman'],['deskripsi'=>'Hadits terkait iman'])` untuk tema-tema utama, dan `HadithStatus::firstOrCreate(['nama_status'=>'Shahih'],['warna_badge'=>'#2e7d32'])` dst untuk 3 status kedudukan. Daftarkan pemanggilan seeder ini di DatabaseSeeder.php setelah QuranSeeder. Teks isi hadits (teks_arab/teks_terjemah) TIDAK di-generate oleh AI — sediakan placeholder kosong/comment agar diisi tim dari sumber berlisensi resmi."
+    ],
+    [
+      "BL-021",
+      "E4. Modul Hadist",
+      "Controller: app/Http/Controllers/HadithController.php@index | View: resources/views/hadist/index.blade.php | Route: /hadist",
+      "Sebagai Pengguna, saya ingin membuka halaman Hadist dan berpindah antar tab Buku Hadits, Tema, dan Kedudukan, agar saya bisa menjelajah hadist dari berbagai sudut pandang klasifikasi.",
+      "- Tab 'Buku Hadits' menampilkan grid kartu HadithBook (nomor urut, nama, penulis, nama arab).\n- Tab 'Tema' menampilkan grid kartu HadithTheme (nomor, nama tema, deskripsi singkat).\n- Tab 'Kedudukan' menampilkan daftar HadithStatus beserta jumlah hadits per status.\n- Kolom pencarian di atas tab memfilter daftar aktif secara live (client-side atau AJAX) berdasarkan tab yang sedang dibuka.\n- Perpindahan tab tidak reload halaman penuh (Alpine.js switchHadistTab pattern).",
+      "Must",
+      "5",
+      "Rilis 1 - Fondasi",
+      "Prototype hadist.html view-hadist, switchHadistTab()",
+      "To Do",
+      "Implementasikan `HadithController@index` yang mengembalikan HadithBook::orderBy('urutan')->get(), HadithTheme::orderBy('urutan')->get(), dan HadithStatus::withCount('hadiths')->get() sekaligus ke satu view. Buat Blade `resources/views/hadist/index.blade.php` dengan Alpine.js x-data={tab:'buku'} untuk 3 tombol filter (Buku Hadits/Tema/Kedudukan) yang men-toggle x-show pada 3 section (id hadist-content-buku, hadist-content-tema, hadist-content-kedudukan) meniru struktur prototype persis, termasuk search bar di atas filter. Route: Route::get('/hadist',[HadithController::class,'index'])->name('hadist.index');."
+    ],
+    [
+      "BL-022",
+      "E4. Modul Hadist",
+      "Controller: app/Http/Controllers/HadithController.php@show | View: resources/views/hadist/detail.blade.php | Route: /hadist/kitab/{book}",
+      "Sebagai Pengguna, saya ingin membuka daftar isi hadits dari satu kitab tertentu dan membaca detail sebuah hadits (teks Arab, terjemah, perawi, kedudukan), agar saya bisa mempelajari hadits secara mendalam per kitab.",
+      "- Klik kartu kitab pada tab 'Buku Hadits' membuka daftar hadits milik kitab tersebut (nomor hadits + cuplikan) dengan paginasi.\n- Klik satu hadits membuka detail berisi teks_arab (rtl), teks_terjemah, nama perawi, dan badge kedudukan (warna sesuai hadith_status.warna_badge).\n- Halaman detail menyediakan tombol kembali ke daftar kitab.",
+      "Should",
+      "5",
+      "Rilis 2 - Konten Lanjutan",
+      "Prototype hadist.html (Lihat/detail per kitab, badge kedudukan)",
+      "To Do",
+      "Implementasikan `HadithController@show(HadithBook $book)` yang mengembalikan Hadith::where('hadith_book_id',$book->id)->with('status')->orderBy('nomor_hadits')->paginate(20), dan `HadithController@detail(Hadith $hadith)` untuk halaman satu hadits (load relasi book, theme, status). Buat Blade `resources/views/hadist/kitab.blade.php` (daftar + paginasi Laravel default) dan `resources/views/hadist/detail.blade.php` (teks arab besar dir=rtl, terjemah, perawi, badge kedudukan berwarna dinamis style=\"background-color:{{ $hadith->status->warna_badge }}\"). Route tambahan: Route::get('/hadist/kitab/{book}',[HadithController::class,'show'])->name('hadist.kitab'); Route::get('/hadist/{hadith}',[HadithController::class,'detail'])->name('hadist.detail');."
+    ],
+    [
+      "BL-023",
+      "E4. Modul Hadist",
+      "Controller: app/Http/Controllers/Api/HadithSearchController.php | Route: routes/api.php GET /api/hadist/search",
+      "Sebagai Pengguna, saya ingin mencari hadits berdasarkan kata kunci (judul kitab, terjemah, atau perawi), agar saya bisa cepat menemukan hadits yang relevan tanpa menelusuri satu per satu kitab.",
+      "- Endpoint pencarian menerima query string 'q' dan mengembalikan daftar hadits (maks 20 hasil) yang cocok pada kolom teks_terjemah atau perawi.\n- Pencarian tidak case-sensitive dan mengabaikan tag HTML/karakter berbahaya pada input (sanitasi).\n- Hasil kosong menampilkan pesan 'Tidak ditemukan hadits yang sesuai' pada UI, bukan error 500.",
+      "Should",
+      "5",
+      "Rilis 2 - Konten Lanjutan",
+      "Prototype search bar 'Cari Hadits...'",
+      "To Do",
+      "Buat migration tambahan `xxxx_add_fulltext_index_to_hadiths_table.php` yang menambahkan kolom tsvector `search_vector` beserta GIN index (PostgreSQL) via DB::statement(\"ALTER TABLE hadiths ADD COLUMN search_vector tsvector GENERATED ALWAYS AS (to_tsvector('indonesian', coalesce(teks_terjemah,'') || ' ' || coalesce(perawi,''))) STORED\"); DB::statement('CREATE INDEX hadiths_search_idx ON hadiths USING GIN(search_vector)'). Implementasikan `Api/HadithSearchController@search(Request $request)` yang memvalidasi q required|string|max:100 lalu query `Hadith::whereRaw(\"search_vector @@ plainto_tsquery('indonesian', ?)\", [$request->q])->limit(20)->get()`. Route di routes/api.php: Route::get('/hadist/search', [HadithSearchController::class,'search']);."
+    ],
+    [
+      "BL-024",
+      "E4. Modul Hadist",
+      "Controller: app/Http/Controllers/Admin/HadithAdminController.php | Views: resources/views/admin/hadist/*.blade.php",
+      "Sebagai Admin, saya ingin mengelola data kitab, tema, kedudukan, dan isi hadits melalui Admin Console, agar konten Hadist dapat diperbarui/dikoreksi tanpa akses langsung ke database.",
+      "- Admin dapat CRUD HadithBook, HadithTheme, HadithStatus melalui form sederhana (nama, deskripsi, urutan).\n- Admin dapat CRUD Hadith (pilih kitab & tema via dropdown, isi teks_arab/teks_terjemah/perawi, pilih status kedudukan).\n- Validasi mencegah hadith_book_id/hadith_status_id kosong (wajib pilih dari daftar yang ada).\n- Daftar hadits di Admin mendukung pencarian & paginasi agar tetap responsif walau datanya banyak.",
+      "Should",
+      "8",
+      "Rilis 3 - Admin Lanjutan",
+      "Prototype admin-quran tab (diperluas untuk Hadist, mengikuti pola Kelola Al-Quran)",
+      "To Do",
+      "Implementasikan resource controller `Admin/HadithAdminController` untuk model Hadith (index dengan search+paginate(20), create/store/edit/update/destroy) plus controller ringan terpisah untuk HadithBook/HadithTheme/HadithStatus (bisa 1 controller `Admin/HadithMasterController` dengan method per entitas atau 3 resource controller terpisah sesuai preferensi tim). Form Request `HadithRequest` (hadith_book_id required|exists:hadith_books,id, hadith_status_id required|exists:hadith_status,id, teks_arab required, teks_terjemah required). Buat views `resources/views/admin/hadist/index.blade.php`, `form.blade.php`, dan `master.blade.php` (kelola kitab/tema/status) mengikuti gaya sidebar Admin Console pada prototype. Routes dalam group admin: Route::resource('hadist', HadithAdminController::class);."
+    ],
+    [
+      "BL-025",
+      "E5. Kuis & Gamifikasi",
+      "Migrations: create_quizzes_table.php, create_quiz_questions_table.php, create_quiz_attempts_table.php | Models: Quiz.php, QuizQuestion.php, QuizAttempt.php",
+      "Sebagai Tim Pengembang, saya perlu skema database Kuis (paket kuis, soal, dan riwayat pengerjaan pengguna), agar modul Kuis & Gamifikasi (Katalog Kuis, Kuis Harian, Game Edukasi) memiliki fondasi data yang konsisten.",
+      "- Tabel quizzes: id, judul, kategori (Tajwid/Mufradat/Sejarah Islam/Juz Amma/Game Edukasi), tipe (harian/kategori/game), deskripsi, level_kesulitan, xp_reward, status_aktif (boolean).\n- Tabel quiz_questions: id, quiz_id (FK), pertanyaan, tipe_soal (pilihan_ganda/lengkapi_ayat/susun_terjemahan), pilihan_jawaban (json), jawaban_benar, urutan.\n- Tabel quiz_attempts: id, quiz_id (FK), user_id (FK), skor, jumlah_benar, jumlah_soal, durasi_detik, xp_didapat, completed_at.\n- Relasi FK aman: quiz_questions.quiz_id cascade saat quiz dihapus, quiz_attempts tetap tersimpan (restrict) untuk keperluan riwayat/leaderboard.",
+      "Must",
+      "8",
+      "Rilis 2 - Kuis & Gamifikasi",
+      "Prototype view-quiz (Katalog Kuis, Kuis Harian, Kategori Utama, Game Edukasi)",
+      "To Do",
+      "Buat 3 migration: `create_quizzes_table.php` (id, string('judul'), string('kategori'), string('tipe'), text('deskripsi')->nullable(), unsignedTinyInteger('level_kesulitan')->default(1), unsignedInteger('xp_reward')->default(10), boolean('status_aktif')->default(true), timestamps()); `create_quiz_questions_table.php` (id, foreignId('quiz_id')->constrained('quizzes')->cascadeOnDelete(), text('pertanyaan'), string('tipe_soal'), json('pilihan_jawaban')->nullable(), string('jawaban_benar'), unsignedSmallInteger('urutan')->default(0), timestamps()); `create_quiz_attempts_table.php` (id, foreignId('quiz_id')->constrained('quizzes')->restrictOnDelete(), foreignId('user_id')->constrained('users')->cascadeOnDelete(), unsignedInteger('skor')->default(0), unsignedSmallInteger('jumlah_benar')->default(0), unsignedSmallInteger('jumlah_soal')->default(0), unsignedInteger('durasi_detik')->nullable(), unsignedInteger('xp_didapat')->default(0), timestamp('completed_at')->nullable(), timestamps()). Buat model Quiz.php (hasMany QuizQuestion, hasMany QuizAttempt), QuizQuestion.php (belongsTo Quiz), QuizAttempt.php (belongsTo Quiz, belongsTo User)."
+    ],
+    [
+      "BL-026",
+      "E5. Kuis & Gamifikasi",
+      "Controller: app/Http/Controllers/QuizController.php@katalog | View: resources/views/quiz/katalog.blade.php | Route: /kuis",
+      "Sebagai Pengguna, saya ingin membuka Katalog Kuis berisi Kuis Harian, kategori utama (Tajwid, Mufradat, Sejarah Islam, Juz Amma), dan Game Edukasi, agar saya bisa memilih jenis latihan sesuai minat saya hari ini.",
+      "- Bagian atas menampilkan 1 kartu 'Kuis Harian' (quiz dengan tipe='harian' & status_aktif=true) beserta tombol 'Mulai'.\n- Bagian 'Kategori Utama' menampilkan kartu per kategori (Tajwid, Mufradat, Sejarah Islam) dengan progres ringkas (opsional) dan tombol lanjut/mulai.\n- Bagian 'Kuis Juz Amma' & 'Game Edukasi' (Lengkapi Ayat, Susun Terjemahan) tampil sebagai kartu terpisah.\n- Klik salah satu kartu menavigasi ke halaman Play Kuis (E5-3) dengan quiz_id yang sesuai.",
+      "Must",
+      "5",
+      "Rilis 2 - Kuis & Gamifikasi",
+      "Prototype view-quiz (Kuis Harian, Kategori Utama, Game Edukasi)",
+      "To Do",
+      "Implementasikan `QuizController@katalog` yang mengambil Quiz::where('tipe','harian')->where('status_aktif',true)->first() untuk Kuis Harian, dan Quiz::where('tipe','kategori')->where('status_aktif',true)->get()->groupBy('kategori') untuk kategori utama, serta Quiz::where('tipe','game')->get() untuk Game Edukasi. Buat Blade `resources/views/quiz/katalog.blade.php` mereplikasi struktur Katalog Kuis pada prototype (kartu Kuis Harian gradient biru, grid Kategori Utama, section Game Edukasi) dengan tombol yang mengarah ke route quiz.play. Route: Route::get('/kuis',[QuizController::class,'katalog'])->name('quiz.katalog');."
+    ],
+    [
+      "BL-027",
+      "E5. Kuis & Gamifikasi",
+      "Controller: app/Http/Controllers/QuizController.php@play, @submit | View: resources/views/quiz/play.blade.php, hasil.blade.php",
+      "Sebagai Pengguna, saya ingin mengerjakan soal-soal sebuah kuis satu per satu dan melihat hasil skor di akhir, agar saya tahu seberapa baik pemahaman saya dan mendapat reward XP.",
+      "- Halaman Play menampilkan 1 soal pada satu waktu (atau daftar soal berurutan) sesuai tipe_soal (pilihan_ganda/lengkapi_ayat/susun_terjemahan), dengan tombol navigasi Berikutnya/Selesai.\n- Setelah submit seluruh jawaban, sistem menghitung jumlah_benar, skor, dan xp_didapat (mengacu GamificationService), lalu menyimpan baris quiz_attempts.\n- Halaman Hasil menampilkan skor akhir, jumlah benar/salah, dan XP yang diperoleh, serta tombol 'Kembali ke Katalog' dan 'Lihat Leaderboard'.\n- xp_total & streak_count pada tabel users diperbarui otomatis setelah kuis selesai.",
+      "Must",
+      "8",
+      "Rilis 2 - Kuis & Gamifikasi",
+      "Prototype view-quiz result screen (dari komentar HTML 'Quiz Result Screen')",
+      "To Do",
+      "Implementasikan `QuizController@play(Quiz $quiz)` (load quiz.questions terurut) mengembalikan view play.blade.php dengan state soal dikelola Alpine.js (index soal aktif, array jawaban terpilih tersimpan di memori browser hingga submit). Implementasikan `QuizController@submit(Request $request, Quiz $quiz)` yang menerima array jawaban, menghitung jumlah_benar dengan membandingkan ke QuizQuestion.jawaban_benar, memanggil `app/Services/GamificationService.php@prosesHasilKuis(User $user, Quiz $quiz, int $jumlahBenar, int $jumlahSoal)` untuk menghitung skor & xp_didapat, menyimpan QuizAttempt, lalu redirect ke route quiz.hasil dengan attempt id. Buat Blade `play.blade.php` (render satu soal + progress bar) dan `hasil.blade.php` (skor besar, XP animasi ringan CSS, tombol aksi) sesuai gaya prototype (warna orange sebagai aksen sukses)."
+    ],
+    [
+      "BL-028",
+      "E5. Kuis & Gamifikasi",
+      "Service: app/Services/GamificationService.php",
+      "Sebagai Tim Pengembang, saya perlu logika terpusat untuk menghitung XP, streak harian, dan level pengguna, agar aturan gamifikasi konsisten di seluruh fitur (kuis, leaderboard, dashboard admin) dan mudah diubah di satu tempat.",
+      "- Method prosesHasilKuis() menghitung skor (persentase jumlah_benar/jumlah_soal), xp_didapat (xp_reward quiz dikalikan skor, dibulatkan), lalu menambahkannya ke users.xp_total.\n- Method updateStreak() menaikkan users.streak_count jika pengguna aktif di hari berikutnya berturut-turut (berdasar users.last_active_at), atau me-reset ke 1 jika ada jeda lebih dari 1 hari.\n- Seluruh perhitungan dibungkus dalam DB::transaction() agar konsisten (atomic) walau terjadi kegagalan di tengah proses.",
+      "Must",
+      "5",
+      "Rilis 2 - Kuis & Gamifikasi",
+      "Prototype: badge XP & Streak (fire icon) di Home & Leaderboard",
+      "To Do",
+      "Buat `app/Services/GamificationService.php` dengan method: `prosesHasilKuis(User $user, Quiz $quiz, int $jumlahBenar, int $jumlahSoal): array` yang menghitung $skor = round($jumlahBenar/$jumlahSoal*100), $xp = round($quiz->xp_reward * ($jumlahBenar/$jumlahSoal)), lalu di dalam DB::transaction() melakukan $user->increment('xp_total',$xp), memanggil $this->updateStreak($user), dan mengembalikan ['skor'=>$skor,'xp'=>$xp]. Method `updateStreak(User $user): void` membandingkan Carbon::parse($user->last_active_at)->isYesterday() untuk increment streak_count, atau reset ke 1 jika lebih dari 1 hari, lalu update last_active_at = now(). Service ini di-inject (dependency injection) ke QuizController, bukan dipanggil sebagai static helper, agar mudah di-unit test."
+    ],
+    [
+      "BL-029",
+      "E5. Kuis & Gamifikasi",
+      "Controller: app/Http/Controllers/LeaderboardController.php | View: resources/views/leaderboard/index.blade.php | Route: /leaderboard",
+      "Sebagai Pengguna, saya ingin melihat Papan Peringkat (Leaderboard) berdasarkan total XP, agar saya termotivasi berkompetisi secara sehat dengan pengguna lain dalam belajar Al-Qur'an dan Hadist.",
+      "- Halaman menampilkan daftar 10 (atau lebih, dengan paginasi) pengguna teratas diurutkan dari xp_total tertinggi, lengkap dengan avatar, nama, dan XP.\n- Baris milik pengguna yang sedang login disorot (highlight) walau posisinya di luar top 10, dengan menampilkan peringkat aktualnya.\n- Data leaderboard di-cache (mis. Laravel Cache facade, TTL 5-15 menit) agar query berat tidak dijalankan pada setiap request.",
+      "Should",
+      "5",
+      "Rilis 2 - Kuis & Gamifikasi",
+      "Prototype view-leaderboard (Rank 1-10)",
+      "To Do",
+      "Implementasikan `LeaderboardController@index` yang memakai `Cache::remember('leaderboard_top', now()->addMinutes(10), fn() => User::orderByDesc('xp_total')->limit(10)->get())` untuk top 10, dan query terpisah untuk menghitung peringkat aktual user login (mis. `User::where('xp_total','>',auth()->user()->xp_total)->count() + 1`) jika ia tidak masuk top 10. Buat Blade `resources/views/leaderboard/index.blade.php` mereplikasi tampilan Rank 1-10 pada prototype (medali/badge untuk rank 1-3, list untuk rank 4-10, baris highlight untuk user aktif). Route: Route::get('/leaderboard',[LeaderboardController::class,'index'])->name('leaderboard.index'); Tambahkan invalidasi cache (Cache::forget) di dalam GamificationService setelah xp_total berubah signifikan, atau gunakan TTL pendek sebagai kompromi sederhana."
+    ],
+    [
+      "BL-030",
+      "E5. Kuis & Gamifikasi",
+      "Controller: app/Http/Controllers/Admin/QuizAdminController.php | Views: resources/views/admin/quiz/*.blade.php",
+      "Sebagai Admin, saya ingin membuat dan mengelola paket kuis beserta soal-soalnya melalui Admin Console, agar konten kuis dapat terus diperbarui tanpa melibatkan tim pengembang.",
+      "- Admin dapat membuat quiz baru (judul, kategori, tipe, level kesulitan, XP reward, status aktif/nonaktif).\n- Admin dapat menambah/mengubah/menghapus soal dalam satu quiz, termasuk input dinamis pilihan jawaban (mendukung tipe pilihan_ganda, lengkapi_ayat, susun_terjemahan).\n- Validasi memastikan setiap quiz memiliki minimal 1 soal sebelum status_aktif dapat diaktifkan.\n- Perubahan status_aktif langsung memengaruhi tampilan Katalog Kuis (E5-2) di sisi pengguna.",
+      "Must",
+      "8",
+      "Rilis 3 - Admin Lanjutan",
+      "Prototype admin-quiz tab 'Kelola Quiz' (Input Soal & Opsi Jawaban Dinamis)",
+      "To Do",
+      "Implementasikan resource controller `Admin/QuizAdminController` (index, create, store, edit, update, destroy) untuk model Quiz, dan sub-resource nested `Admin/QuizQuestionController` (store, update, destroy) untuk QuizQuestion di bawah quiz tertentu (route: Route::resource('quiz.pertanyaan', QuizQuestionController::class)->shallow()). Form Request `QuizRequest` (judul required, kategori required, tipe required|in:harian,kategori,game, xp_reward required|integer|min:0) dan `QuizQuestionRequest` (pertanyaan required, tipe_soal required|in:pilihan_ganda,lengkapi_ayat,susun_terjemahan, jawaban_benar required). Buat view `resources/views/admin/quiz/form.blade.php` dengan Alpine.js untuk 'Input Soal & Opsi Jawaban Dinamis' (tombol tambah opsi jawaban seperti pola child-card pada Bimbel Grase). Tambahkan validasi server-side: sebelum toggle status_aktif=true, cek `$quiz->questions()->count() > 0` di controller, jika gagal kembalikan error."
+    ],
+    [
+      "BL-031",
+      "E5. Kuis & Gamifikasi",
+      "Controller: app/Http/Controllers/Admin/QuizAdminController.php@skor | View: resources/views/admin/quiz/skor.blade.php",
+      "Sebagai Admin, saya ingin melihat rekap skor/riwayat pengerjaan kuis seluruh pengguna (Kelola Skor), agar saya bisa memantau performa belajar pengguna dan mengevaluasi tingkat kesulitan kuis.",
+      "- Tabel menampilkan daftar quiz_attempts (nama pengguna, judul quiz, skor, jumlah benar/total soal, tanggal pengerjaan) dengan paginasi & filter berdasarkan quiz atau rentang tanggal.\n- Admin dapat mengekspor rekap ke CSV/Excel untuk kebutuhan pelaporan (memanfaatkan package maatwebsite/excel atau export CSV manual).\n- Statistik ringkas (rata-rata skor per kuis) ditampilkan di atas tabel.",
+      "Should",
+      "5",
+      "Rilis 3 - Admin Lanjutan",
+      "Prototype admin-score tab 'Kelola Skor'",
+      "To Do",
+      "Implementasikan `Admin/QuizAdminController@skor(Request $request)` yang meng-query QuizAttempt::with(['user','quiz'])->when($request->quiz_id, fn($q)=>$q->where('quiz_id',$request->quiz_id))->when($request->dari && $request->sampai, fn($q)=>$q->whereBetween('completed_at',[$request->dari,$request->sampai]))->latest('completed_at')->paginate(25), plus agregasi rata-rata skor per quiz via `QuizAttempt::selectRaw('quiz_id, AVG(skor) as rata_rata')->groupBy('quiz_id')->get()`. Buat view `resources/views/admin/quiz/skor.blade.php` (filter form + tabel + baris statistik). Untuk ekspor, buat `app/Exports/QuizAttemptExport.php` (jika memakai maatwebsite/excel) atau method `exportCsv()` yang stream response CSV langsung dari query di atas."
+    ],
+    [
+      "BL-032",
+      "E6. Jadwal Sholat",
+      "Migration: create_prayer_schedule_cache_table.php | Model: PrayerScheduleCache.php | Service: app/Services/PrayerScheduleService.php",
+      "Sebagai Tim Pengembang, saya perlu menyimpan cache jadwal sholat harian per kota, agar aplikasi tidak memanggil API eksternal berulang kali untuk permintaan yang sama pada hari yang sama.",
+      "- Tabel prayer_schedule_cache: id, kota, latitude, longitude, tanggal (date), subuh, dzuhur, ashar, maghrib, isya, imsak, terbit (semua time), raw_response (json), timestamps; unique(kota, tanggal).\n- Service PrayerScheduleService mengecek cache terlebih dahulu sebelum memanggil API eksternal; jika data untuk kota+tanggal sudah ada, gunakan cache.\n- Jika API eksternal gagal/timeout, sistem mengembalikan data cache terakhir yang tersedia (jika ada) alih-alih error 500.",
+      "Should",
+      "5",
+      "Rilis 2 - Fitur Pendukung",
+      "Prototype view-jadwal, fetchJadwalSholat()",
+      "To Do",
+      "Buat migration `create_prayer_schedule_cache_table.php` (id, string('kota'), decimal('latitude',10,7)->nullable(), decimal('longitude',10,7)->nullable(), date('tanggal'), time('subuh'), time('terbit')->nullable(), time('dzuhur'), time('ashar'), time('maghrib'), time('isya'), time('imsak')->nullable(), json('raw_response')->nullable(), timestamps(), unique(['kota','tanggal'])). Buat Model PrayerScheduleCache.php. Buat `app/Services/PrayerScheduleService.php` dengan method `ambilJadwal(string $kota, ?float $lat, ?float $lng, ?Carbon $tanggal=null): PrayerScheduleCache` yang: (1) cek PrayerScheduleCache::where('kota',$kota)->where('tanggal',$tanggal ?? today())->first(); (2) jika tidak ada, panggil API eksternal jadwal sholat (mis. layanan publik yang sudah disetujui tim, konfigurasi endpoint di config/services.php) via Http::get(...); (3) simpan hasil ke PrayerScheduleCache::create([...]); (4) tangkap exception jaringan dengan try/catch dan fallback ke cache terakhir kota tsb (`orderByDesc('tanggal')->first()`) jika API gagal."
+    ],
+    [
+      "BL-033",
+      "E6. Jadwal Sholat",
+      "Controller: app/Http/Controllers/PrayerScheduleController.php | View: resources/views/jadwal/index.blade.php | Route: /jadwal-sholat",
+      "Sebagai Pengguna, saya ingin melihat jadwal waktu sholat hari ini berdasarkan kota/lokasi saya, agar saya tidak melewatkan waktu sholat saat menggunakan aplikasi.",
+      "- Halaman menampilkan waktu Imsak, Subuh, Terbit, Dzuhur, Ashar, Maghrib, dan Isya untuk kota yang dipilih/terdeteksi.\n- Pengguna dapat mengganti kota melalui dropdown/pencarian kota, dan sistem memperbarui jadwal sesuai pilihan.\n- Jika lokasi browser (geolocation) tersedia dan diizinkan pengguna, sistem otomatis mengisi kota terdekat; jika ditolak, pengguna memilih kota manual (default: kota kampus Tazkia).\n- Loading state ditampilkan saat data sedang diambil dari service.",
+      "Should",
+      "5",
+      "Rilis 2 - Fitur Pendukung",
+      "Prototype view-jadwal, fetchJadwalSholat()",
+      "To Do",
+      "Implementasikan `PrayerScheduleController@index(Request $request)` yang menerima parameter opsional kota/lat/lng dari query string (dikirim JS geolocation), memanggil `PrayerScheduleService::ambilJadwal()`, dan mengembalikan view dengan data waktu sholat. Buat Blade `resources/views/jadwal/index.blade.php` mereplikasi tampilan View Jadwal Sholat pada prototype, dengan JS `navigator.geolocation.getCurrentPosition()` untuk mengisi lat/lng lalu memicu fetch AJAX ke route ini (atau reload halaman dengan query string). Sediakan dropdown kota fallback berisi daftar kota yang sudah ditentukan tim. Route: Route::get('/jadwal-sholat',[PrayerScheduleController::class,'index'])->name('jadwal.index');."
+    ],
+    [
+      "BL-034",
+      "E6. Jadwal Sholat",
+      "Config: config/services.php ('aladhan' atau layanan sejenis) | Command: app/Console/Commands/BersihkanCachePrayerSchedule.php",
+      "Sebagai Tim Pengembang, saya perlu mengonfigurasi kredensial/endpoint API jadwal sholat secara terpusat dan membersihkan cache jadwal sholat yang sudah kedaluwarsa, agar sistem tetap efisien dan mudah dikonfigurasi ulang jika penyedia API berganti.",
+      "- Endpoint & parameter API jadwal sholat disimpan di config/services.php dan .env (bukan hardcode di controller/service).\n- Command Artisan (mis. `php artisan jadwal:bersihkan-cache`) menghapus baris prayer_schedule_cache yang tanggalnya lebih dari 30 hari yang lalu.\n- Command dijadwalkan berjalan otomatis setiap hari melalui Laravel Scheduler (routes/console.php atau app/Console/Kernel.php sesuai versi Laravel 13).",
+      "Could",
+      "3",
+      "Rilis 3 - Penyempurnaan",
+      "Kebutuhan operasional non-fungsional (tidak eksplisit di prototype)",
+      "To Do",
+      "Tambahkan konfigurasi di `config/services.php`: 'jadwal_sholat' => ['base_url' => env('JADWAL_SHOLAT_BASE_URL'), 'timeout' => env('JADWAL_SHOLAT_TIMEOUT', 5)], dan variabel terkait di .env.example. Buat command `php artisan make:command BersihkanCachePrayerSchedule` di `app/Console/Commands/BersihkanCachePrayerSchedule.php` dengan signature `jadwal:bersihkan-cache` yang menjalankan `PrayerScheduleCache::where('tanggal','<',now()->subDays(30))->delete()`. Daftarkan penjadwalan harian di `routes/console.php` (Laravel 13): Schedule::command('jadwal:bersihkan-cache')->daily();."
+    ],
+    [
+      "BL-035",
+      "E7. Donasi & Wakaf",
+      "Migrations: create_donations_table.php, create_bank_accounts_table.php | Models: Donation.php, BankAccount.php",
+      "Sebagai Tim Pengembang, saya perlu tabel donasi dan rekening bank tujuan, agar pengguna dapat mengajukan donasi/wakaf pembangunan Pusat Islam Tazkia dan admin dapat memverifikasinya.",
+      "- Tabel donations: id, user_id (FK nullable, mendukung donasi tamu), nominal (decimal), bukti_transfer_path, pesan_kesan (nullable), status (enum: menunggu_verifikasi/terverifikasi/ditolak, default menunggu_verifikasi), verified_by (FK users nullable), verified_at (nullable), timestamps.\n- Tabel bank_accounts: id, nama_bank, nomor_rekening, atas_nama, timestamps.\n- Kolom nominal memakai tipe decimal(15,2) agar akurat untuk nilai rupiah besar.",
+      "Must",
+      "5",
+      "Rilis 2 - Donasi",
+      "Prototype view-donasi, processDonation()",
+      "To Do",
+      "Buat migration `create_bank_accounts_table.php` (id, string('nama_bank'), string('nomor_rekening'), string('atas_nama'), timestamps()) dan `create_donations_table.php` (id, foreignId('user_id')->nullable()->constrained('users')->nullOnDelete(), decimal('nominal',15,2), string('bukti_transfer_path'), text('pesan_kesan')->nullable(), string('status')->default('menunggu_verifikasi'), foreignId('verified_by')->nullable()->constrained('users')->nullOnDelete(), timestamp('verified_at')->nullable(), timestamps()). Buat Model Donation.php ($casts nominal=>decimal:2) dan BankAccount.php."
+    ],
+    [
+      "BL-036",
+      "E7. Donasi & Wakaf",
+      "Controller: app/Http/Controllers/DonationController.php | View: resources/views/donasi/index.blade.php | Route: /donasi",
+      "Sebagai Pengguna, saya ingin mengisi form donasi (nominal, upload bukti transfer, pesan/kesan) dan melihat info rekening tujuan, agar kontribusi saya untuk pembangunan Pusat Islam Tazkia tercatat dengan baik.",
+      "- Halaman menampilkan info rekening bank (dari tabel bank_accounts) dan form: Nominal Donasi (angka), Upload Bukti Transfer (JPG/PNG/PDF maks 2MB), Pesan & Kesan (opsional).\n- Validasi menolak file di luar tipe/ukuran yang diizinkan dengan pesan error jelas.\n- Setelah submit sukses, baris donations tersimpan dengan status 'menunggu_verifikasi' dan pengguna melihat pesan konfirmasi/toast.\n- Bukti transfer disimpan aman di storage (bukan public langsung tanpa kontrol) menggunakan Laravel Storage facade.",
+      "Must",
+      "5",
+      "Rilis 2 - Donasi",
+      "Prototype view-donasi (Info Rekening, Nominal, Upload Bukti, Pesan & Kesan)",
+      "To Do",
+      "Implementasikan `DonationController@index` (return view dengan BankAccount::first()) dan `DonationController@store(DonationRequest $request)` dengan Form Request `DonationRequest` (nominal required|numeric|min:1000, bukti_transfer required|file|mimes:jpg,jpeg,png,pdf|max:2048, pesan_kesan nullable|string|max:1000). Pada method store: simpan file via `$path = $request->file('bukti_transfer')->store('bukti-donasi','private')` lalu `Donation::create(['user_id'=>auth()->id(),'nominal'=>$request->nominal,'bukti_transfer_path'=>$path,'pesan_kesan'=>$request->pesan_kesan])`. Buat Blade `resources/views/donasi/index.blade.php` mereplikasi tampilan prototype (Banner 'Pembangunan Pusat Islam Tazkia', Info Rekening, form dengan preview nama file terupload). Route: Route::get('/donasi',[DonationController::class,'index'])->name('donasi.index'); Route::post('/donasi',[DonationController::class,'store'])->name('donasi.store');."
+    ],
+    [
+      "BL-037",
+      "E7. Donasi & Wakaf",
+      "Controller: app/Http/Controllers/Admin/DonationAdminController.php | Views: resources/views/admin/donasi/index.blade.php",
+      "Sebagai Admin, saya ingin memverifikasi atau menolak setiap pengajuan donasi berdasarkan bukti transfer yang diunggah, agar dana yang tercatat di sistem benar-benar valid dan dapat dipertanggungjawabkan.",
+      "- Daftar donasi menampilkan nama pengguna (atau 'Tamu' jika user_id null), nominal, tanggal pengajuan, status, dan tautan pratinjau bukti transfer.\n- Tombol 'Verifikasi' mengubah status menjadi 'terverifikasi', mencatat verified_by (admin yang login) dan verified_at (now()).\n- Tombol 'Tolak' mengubah status menjadi 'ditolak' disertai kolom alasan penolakan opsional.\n- Filter status (menunggu/terverifikasi/ditolak) tersedia di atas tabel untuk mempermudah triase.",
+      "Must",
+      "5",
+      "Rilis 2 - Donasi",
+      "Prototype admin-donasi tab, view-receipt-modal ('View Receipt Modal')",
+      "To Do",
+      "Implementasikan `Admin/DonationAdminController@index(Request $request)` dengan filter status via query string, dan `@verifikasi(Donation $donation)` yang meng-update ['status'=>'terverifikasi','verified_by'=>auth()->id(),'verified_at'=>now()], serta `@tolak(Request $request, Donation $donation)` yang meng-update ['status'=>'ditolak'] (tambahkan kolom nullable 'alasan_penolakan' via migration kecil bila diperlukan). Sediakan `@lihatBukti(Donation $donation)` yang me-return Storage::disk('private')->response($donation->bukti_transfer_path) agar file hanya bisa diakses admin yang berwenang (bukan URL publik langsung). Buat view `resources/views/admin/donasi/index.blade.php` dengan modal pratinjau bukti transfer (mereplikasi 'View Receipt Modal' pada prototype)."
+    ],
+    [
+      "BL-038",
+      "E7. Donasi & Wakaf",
+      "Dashboard widget: app/Http/Controllers/Admin/DashboardController.php (tambahan query donasi)",
+      "Sebagai Admin, saya ingin melihat total donasi terverifikasi pada Dashboard Ringkasan Platform, agar saya bisa memantau progres penggalangan dana pembangunan Pusat Islam Tazkia secara real-time.",
+      "- Kartu KPI 'Total Donasi' pada Dashboard menampilkan SUM(nominal) dari donations berstatus 'terverifikasi', diformat sebagai Rupiah.\n- Angka diperbarui otomatis setiap kali admin memverifikasi donasi baru (tidak memerlukan cache basi lebih dari beberapa menit).\n- Aktivitas 'Hamba Allah mendonasikan Rp X' muncul di feed Aktivitas Terbaru setelah donasi terverifikasi.",
+      "Should",
+      "3",
+      "Rilis 3 - Admin Lanjutan",
+      "Prototype admin-overview 'Total Donasi' stat card & recent activity",
+      "To Do",
+      "Tambahkan pada `Admin/DashboardController@index`: `$totalDonasi = Donation::where('status','terverifikasi')->sum('nominal')`, kirim ke view sebagai KPI card (format menggunakan `number_format($totalDonasi,0,',','.')` diawali 'Rp'). Tambahkan pencatatan ke tabel activity_logs (lihat E9) di dalam `Admin/DonationAdminController@verifikasi` setelah update sukses: `ActivityLog::create(['tipe_aktivitas'=>'donasi','deskripsi'=>'Donasi terverifikasi sejumlah Rp'.number_format($donation->nominal,0,',','.'),'user_id'=>$donation->user_id])`."
+    ],
+    [
+      "BL-039",
+      "E7. Donasi & Wakaf",
+      "Controller: app/Http/Controllers/Admin/BankAccountAdminController.php | View: resources/views/admin/donasi/rekening.blade.php",
+      "Sebagai Admin, saya ingin mengelola daftar rekening bank tujuan donasi, agar informasi rekening yang tampil di halaman Donasi (E7-2) selalu akurat dan dapat diperbarui kapan saja.",
+      "- Admin dapat menambah, mengubah, dan menghapus data rekening bank (nama bank, nomor rekening, atas nama).\n- Perubahan langsung tercermin di halaman publik Donasi tanpa perlu deploy ulang.\n- Validasi mencegah nomor rekening kosong atau berformat tidak wajar (hanya digit/spasi).",
+      "Could",
+      "3",
+      "Rilis 3 - Penyempurnaan",
+      "Prototype 'Info Rekening Bank' pada view-donasi",
+      "To Do",
+      "Implementasikan resource controller `Admin/BankAccountAdminController` (index, store, update, destroy) dengan Form Request `BankAccountRequest` (nama_bank required|string, nomor_rekening required|regex:/^[0-9 ]+$/, atas_nama required|string). Buat view `resources/views/admin/donasi/rekening.blade.php` (tabel + form modal tambah/ubah). Routes: Route::resource('rekening', BankAccountAdminController::class)->except('show');."
+    ],
+    [
+      "BL-040",
+      "E7. Donasi & Wakaf",
+      "Notifikasi: app/Notifications/DonasiTerverifikasi.php (opsional email/queue)",
+      "Sebagai Pengguna yang berdonasi, saya ingin menerima notifikasi (email atau in-app) saat donasi saya sudah diverifikasi admin, agar saya mendapat kepastian bahwa kontribusi saya telah diterima.",
+      "- Setelah admin memverifikasi donasi, sistem mengirim notifikasi ke pengguna terkait (jika user_id tidak null) melalui email dan/atau notifikasi database Laravel.\n- Pengiriman notifikasi dijalankan melalui queue (tidak memblokir response admin saat verifikasi).\n- Jika pengiriman gagal (mis. SMTP down), kegagalan tercatat di log tanpa menggagalkan proses verifikasi donasi itu sendiri.",
+      "Could",
+      "3",
+      "Rilis 3 - Penyempurnaan",
+      "Kebutuhan operasional non-fungsional (tidak eksplisit di prototype)",
+      "To Do",
+      "Buat `php artisan make:notification DonasiTerverifikasi` di `app/Notifications/DonasiTerverifikasi.php` yang meng-implements ShouldQueue, dengan method via() mengembalikan ['mail','database'] jika user memiliki email, atau ['database'] saja jika donasi tamu. Panggil `$donation->user?->notify(new DonasiTerverifikasi($donation))` di akhir `Admin/DonationAdminController@verifikasi` setelah update status sukses, dibungkus try/catch agar kegagalan notifikasi tidak melempar exception ke response utama. Pastikan QUEUE_CONNECTION di .env sudah diarahkan ke driver selain 'sync' (mis. database/redis) sesuai keputusan tim infrastruktur di E10."
+    ],
+    [
+      "BL-041",
+      "E8. Ekonomi Syariah (Ayat & Hadist Ekonomi)",
+      "Migration: create_ayat_hadits_ekonomi_table.php | Model: AyatHaditsEkonomi.php | Seeder: EkonomiSeeder.php",
+      "Sebagai Tim Pengembang, saya perlu tabel referensi ayat & hadits bertema ekonomi syariah (Administrasi, Akuntansi, Distribusi, dst.), agar halaman 'Ayat Hadist Ekonomi' dapat menampilkan daftar terkategori sesuai prototype.",
+      "- Tabel ayat_hadits_ekonomi: id, kategori (mis. Administrasi, Akuntansi, Distribusi, dan kategori lain sesuai kebutuhan tim), judul, isi_singkat, referensi_ayat_id (FK ke ayats, nullable), referensi_hadits_id (FK ke hadiths, nullable).\n- EkonomiSeeder mengisi minimal kategori yang sudah tampil pada prototype (Administrasi, Akuntansi, Distribusi) dengan judul yang jelas.\n- Setiap baris minimal terhubung ke salah satu dari referensi_ayat_id atau referensi_hadits_id (tidak boleh keduanya kosong — divalidasi di level aplikasi/form, bukan constraint DB yang kaku).",
+      "Should",
+      "3",
+      "Rilis 2 - Konten Lanjutan",
+      "Prototype view-ekonomi (Administrasi, Akuntansi, Distribusi)",
+      "To Do",
+      "Buat migration `create_ayat_hadits_ekonomi_table.php` (id, string('kategori'), string('judul'), text('isi_singkat')->nullable(), foreignId('referensi_ayat_id')->nullable()->constrained('ayats')->nullOnDelete(), foreignId('referensi_hadits_id')->nullable()->constrained('hadiths')->nullOnDelete(), timestamps()). Buat Model AyatHaditsEkonomi.php (belongsTo Ayat, belongsTo Hadith). Buat `database/seeders/EkonomiSeeder.php` yang mengisi baris untuk kategori 'Administrasi', 'Akuntansi', 'Distribusi' dengan judul sesuai contoh pada prototype ('Ayat - Administrasi', 'Ayat - Akuntansi', 'Ayat - Distribusi'); isi_singkat & referensi ayat/hadits ditentukan tim (tidak dikarang bebas oleh AI)."
+    ],
+    [
+      "BL-042",
+      "E8. Ekonomi Syariah (Ayat & Hadist Ekonomi)",
+      "Controller: app/Http/Controllers/EkonomiController.php | View: resources/views/ekonomi/index.blade.php | Route: /ekonomi",
+      "Sebagai Pengguna, saya ingin membuka halaman 'Ayat Hadist Ekonomi' berbentuk tabel dengan pencarian dan opsi jumlah entri per halaman, agar saya bisa mempelajari dalil-dalil ekonomi syariah dengan mudah dicari.",
+      "- Tabel menampilkan kolom 'Daftar Ayat Hadist Ekonomi' dan tombol 'Lihat' per baris, dengan opsi jumlah entri (10/25/50) dan kolom pencarian di atas tabel (mengikuti pola DataTable pada prototype).\n- Klik 'Lihat' membuka detail (isi_singkat serta cuplikan referensi ayat/hadits terkait) dalam modal atau halaman terpisah.\n- Paginasi berjalan baik untuk jumlah data besar tanpa memuat seluruh baris sekaligus (server-side pagination).",
+      "Should",
+      "5",
+      "Rilis 2 - Konten Lanjutan",
+      "Prototype view-ekonomi (Tampilkan entri, Cari, tombol Lihat)",
+      "To Do",
+      "Implementasikan `EkonomiController@index(Request $request)` yang menerima parameter 'per_page' (10/25/50, default 10) dan 'q' (pencarian judul/kategori), lalu `AyatHaditsEkonomi::when($request->q, fn($q2)=>$q2->where('judul','ilike','%'.$request->q.'%'))->paginate($request->per_page ?? 10)`. Buat Blade `resources/views/ekonomi/index.blade.php` mereplikasi struktur tabel pada prototype (thead navy, tombol 'Lihat' orange, dropdown jumlah entri, search box) dan `resources/views/ekonomi/detail-modal.blade.php` untuk menampilkan isi_singkat + referensi ayat/hadits terkait (load relasi via with(['ayat','hadits'])). Route: Route::get('/ekonomi',[EkonomiController::class,'index'])->name('ekonomi.index');."
+    ],
+    [
+      "BL-043",
+      "E8. Ekonomi Syariah (Ayat & Hadist Ekonomi)",
+      "Controller: app/Http/Controllers/Admin/EkonomiAdminController.php | View: resources/views/admin/ekonomi/index.blade.php",
+      "Sebagai Admin, saya ingin mengelola daftar Ayat Hadist Ekonomi (tambah/ubah/hapus kategori & referensi), agar konten edukasi ekonomi syariah dapat terus diperkaya sesuai kebutuhan kurikulum Tazkia.",
+      "- Form tambah/ubah memuat kategori (dropdown/teks bebas), judul, isi singkat, dan pemilihan referensi ayat dan/atau hadits (dropdown pencarian berbasis AJAX agar tidak memuat ribuan opsi sekaligus).\n- Validasi memastikan minimal salah satu dari referensi_ayat_id atau referensi_hadits_id diisi.\n- Daftar di Admin mendukung pencarian & filter kategori.",
+      "Could",
+      "5",
+      "Rilis 3 - Admin Lanjutan",
+      "Prototype admin-quran tab (diperluas untuk Ekonomi Syariah)",
+      "To Do",
+      "Implementasikan resource controller `Admin/EkonomiAdminController` dengan Form Request `EkonomiRequest` yang memakai custom validation rule (Closure) memastikan salah satu dari referensi_ayat_id/referensi_hadits_id terisi (jika tidak, tambahkan pesan error 'Pilih minimal satu referensi ayat atau hadits'). Sediakan endpoint AJAX ringan `Admin/EkonomiAdminController@cariAyat` dan `@cariHadits` (return JSON hasil pencarian singkat, dipakai oleh Select2/Alpine combobox pada form) agar dropdown referensi tidak memuat seluruh data sekaligus. Buat view `resources/views/admin/ekonomi/index.blade.php` dan `form.blade.php` sesuai gaya Admin Console."
+    ],
+    [
+      "BL-044",
+      "E9. Admin Console",
+      "Layout: resources/views/admin/layouts/app.blade.php | Component: sidebar, header",
+      "Sebagai Admin, saya ingin memiliki layout Admin Console konsisten (sidebar navigasi & header) di seluruh halaman admin, agar navigasi antar modul (Pengguna, Al-Qur'an, Kuis, Skor, Donasi, Tajwid) terasa satu kesatuan.",
+      "- Sidebar menampilkan menu: Ringkasan, Kelola Pengguna, Kelola Al-Qur'an, Kelola Kuis, Kelola Skor, Kelola Donasi, Kelola Tajwid — masing-masing menu aktif ditandai highlight sesuai halaman yang sedang dibuka.\n- Header menampilkan judul halaman dinamis, kolom pencarian global (opsional), dan tombol logout.\n- Sidebar dapat di-collapse/toggle pada layar kecil (mobile), mengikuti pola toggleAdminSidebar() di prototype.\n- Layout ini dipakai (extend/include) oleh seluruh view admin lain (E3, E4, E5, E7, E8, E9).",
+      "Must",
+      "5",
+      "Rilis 2 - Admin Fondasi",
+      "Prototype admin-sidebar, toggleAdminSidebar(), admin-sidebar-mobile-toggle",
+      "To Do",
+      "Buat Blade layout `resources/views/admin/layouts/app.blade.php` dengan @yield('content') / @section, berisi partial `resources/views/admin/partials/sidebar.blade.php` (menu di atas dengan Route::currentRouteName() untuk state aktif) dan `resources/views/admin/partials/header.blade.php`. Gunakan Alpine.js x-data={sidebarOpen:false} untuk toggle sidebar mobile (tombol dengan id admin-sidebar-mobile-toggle pada prototype). Warna & tipografi mengikuti prototype (navy #132c5a sidebar, aksen orange #f37021 untuk item aktif). Seluruh controller admin di epic lain memakai @extends('admin.layouts.app') pada view masing-masing."
+    ],
+    [
+      "BL-045",
+      "E9. Admin Console",
+      "Migration: create_activity_logs_table.php | Model: ActivityLog.php | Controller: app/Http/Controllers/Admin/DashboardController.php",
+      "Sebagai Admin, saya ingin melihat Dashboard Ringkasan Platform berisi KPI utama (total pengguna, pengguna aktif hari ini, kuis selesai, total donasi) dan feed Aktivitas Terbaru, agar saya punya gambaran cepat kondisi platform tanpa membuka tiap modul satu per satu.",
+      "- Tabel activity_logs (id, user_id FK nullable, tipe_aktivitas, deskripsi, created_at) tersedia dan diisi otomatis dari event-event penting (registrasi, kuis selesai, donasi terverifikasi).\n- Dashboard menampilkan 4 kartu KPI: Total Pengguna (COUNT users), Aktif Hari Ini (users dengan last_active_at=hari ini), Kuis Selesai (COUNT quiz_attempts), Total Donasi (SUM donations terverifikasi — sudah ada di E7).\n- Feed Aktivitas Terbaru menampilkan 10 aktivitas terbaru dari activity_logs, masing-masing dengan ikon sesuai tipe_aktivitas dan waktu relatif ('X menit lalu').",
+      "Must",
+      "8",
+      "Rilis 2 - Admin Fondasi",
+      "Prototype admin-overview (Ringkasan Platform, stat cards, Aktivitas Terbaru)",
+      "To Do",
+      "Buat migration `create_activity_logs_table.php` (id, foreignId('user_id')->nullable()->constrained('users')->nullOnDelete(), string('tipe_aktivitas'), string('deskripsi'), timestamps()) dan Model ActivityLog.php. Implementasikan `Admin/DashboardController@index` yang meng-query 4 KPI di atas (gunakan Cache::remember TTL singkat untuk KPI yang berat) dan `ActivityLog::with('user')->latest()->limit(10)->get()` untuk feed, memakai accessor `created_at->diffForHumans()` untuk waktu relatif. Buat Blade `resources/views/admin/dashboard.blade.php` extends layout admin, mereplikasi 4 stat card + feed aktivitas pada prototype (kartu ke-4 bertema gelap sesuai 'Stat Card 4 Dark Theme'). Tambahkan pemanggilan `ActivityLog::create()` pada AuthController@register (tipe 'registrasi') dan QuizController@submit (tipe 'kuis_selesai') sebagai sumber data awal feed."
+    ],
+    [
+      "BL-046",
+      "E9. Admin Console",
+      "Controller: app/Http/Controllers/Admin/UserAdminController.php | View: resources/views/admin/users/index.blade.php",
+      "Sebagai Admin, saya ingin melihat, mencari, dan mengelola daftar seluruh pengguna terdaftar (termasuk mengubah role), agar saya dapat mengelola akses admin/pengguna dan menindaklanjuti akun bermasalah.",
+      "- Tabel pengguna menampilkan nama, email, role, XP, streak, dan tanggal bergabung, dengan pencarian nama/email dan paginasi.\n- Admin dapat mengubah role pengguna (pengguna <-> admin) melalui dropdown/aksi, dengan konfirmasi sebelum submit.\n- Admin dapat menonaktifkan (soft-disable, bukan hapus permanen) akun bermasalah — tambahkan kolom is_active pada users bila diperlukan.\n- Admin tidak dapat menghapus/menonaktifkan akunnya sendiri melalui halaman ini (validasi guard sederhana).",
+      "Must",
+      "5",
+      "Rilis 2 - Admin Fondasi",
+      "Prototype admin-users tab 'Kelola Pengguna'",
+      "To Do",
+      "Tambahkan migration kecil `xxxx_add_is_active_to_users_table.php` (boolean('is_active')->default(true)). Implementasikan `Admin/UserAdminController@index(Request $request)` dengan pencarian nama/email (ilike) + paginate(20), `@updateRole(Request $request, User $user)` yang memvalidasi role in:pengguna,admin dan menolak jika $user->id === auth()->id(), serta `@toggleActive(User $user)` untuk mengubah is_active (juga menolak self-disable). Buat view `resources/views/admin/users/index.blade.php` (tabel + dropdown aksi per baris + modal konfirmasi Alpine.js). Routes dalam group admin: Route::get('/users',[UserAdminController::class,'index'])->name('users.index'); Route::patch('/users/{user}/role',...); Route::patch('/users/{user}/toggle-active',...);."
+    ],
+    [
+      "BL-047",
+      "E9. Admin Console",
+      "Chart data endpoint: app/Http/Controllers/Admin/DashboardController.php@chartKuis | JS: resources/js/admin-charts.js",
+      "Sebagai Admin, saya ingin melihat grafik performa kuis (jumlah pengerjaan per hari dalam seminggu terakhir) pada Dashboard, agar saya bisa memantau tren keterlibatan pengguna terhadap fitur kuis dari waktu ke waktu.",
+      "- Endpoint mengembalikan data agregat jumlah quiz_attempts per hari untuk 7 hari terakhir dalam format JSON siap dipakai library chart (mis. Chart.js).\n- Grafik pada Dashboard menampilkan batang/garis per hari (Senin-Minggu) sesuai gaya 'Mockup Chart' pada prototype.\n- Endpoint hanya dapat diakses oleh admin (dilindungi middleware admin & auth).",
+      "Could",
+      "3",
+      "Rilis 3 - Admin Lanjutan",
+      "Prototype 'Performa Kuis' Mockup Chart pada admin-overview",
+      "To Do",
+      "Tambahkan `Admin/DashboardController@chartKuis` yang meng-query `QuizAttempt::selectRaw(\"DATE(completed_at) as tanggal, COUNT(*) as jumlah\")->where('completed_at','>=',now()->subDays(7))->groupBy('tanggal')->orderBy('tanggal')->get()` dan mengembalikan JSON. Route: Route::get('/dashboard/chart-kuis',[DashboardController::class,'chartKuis'])->name('dashboard.chart-kuis') di dalam group middleware admin. Buat `resources/js/admin-charts.js` yang fetch endpoint ini via Alpine.js/axios dan merender bar chart memakai Chart.js (import via CDN sesuai kebiasaan proyek atau npm jika build pipeline Vite sudah disiapkan di E10)."
+    ],
+    [
+      "BL-048",
+      "E10. Non-Fungsional, Keamanan & Infrastruktur",
+      "Project setup: composer.json, config/database.php, .env.example",
+      "Sebagai Tim Pengembang, saya perlu proyek Laravel 13 dengan PHP 8.5 terpasang dan terkoneksi ke PostgreSQL, agar seluruh epic di atas (E1-E9) memiliki fondasi teknis yang benar sejak awal.",
+      "- Proyek dibuat dengan `composer create-project laravel/laravel` versi yang menargetkan Laravel 13 & PHP >=8.5 (composer.json 'php' => '^8.5').\n- config/database.php terkoneksi ke PostgreSQL (driver 'pgsql'), variabel koneksi (host, port, database, username, password) dibaca dari .env.\n- `php artisan migrate` berjalan sukses ke database PostgreSQL kosong tanpa error skema.\n- .env.example memuat seluruh variabel wajib (DB_*, APP_*, MAIL_*, QUEUE_CONNECTION, dsb.) sebagai referensi tim.",
+      "Must",
+      "5",
+      "Rilis 1 - Fondasi",
+      "Kebutuhan teknis dasar seluruh aplikasi",
+      "To Do",
+      "Inisialisasi proyek dengan `composer create-project laravel/laravel qur-an-tadzkia \"^13.0\"` (pastikan composer.json mensyaratkan \"php\": \"^8.5\"). Set `config/database.php` connection default ke 'pgsql', pastikan bagian 'pgsql' array memakai env('DB_HOST','127.0.0.1'), env('DB_PORT','5432'), env('DB_DATABASE'), env('DB_USERNAME'), env('DB_PASSWORD'), 'charset'=>'utf8', 'search_path'=>'public'. Perbarui `.env.example` dengan DB_CONNECTION=pgsql dan variabel terkait. Jalankan `php artisan migrate` untuk memverifikasi koneksi setelah migration dari epic lain tersedia."
+    ],
+    [
+      "BL-049",
+      "E10. Non-Fungsional, Keamanan & Infrastruktur",
+      "Auth scaffolding: composer require laravel/breeze (opsional) | Package: spatie/laravel-permission",
+      "Sebagai Tim Pengembang, saya ingin memakai scaffolding autentikasi dan paket manajemen peran yang teruji, agar implementasi login/register/RBAC (E1, E9) lebih aman dan tidak menemukan ulang roda (reinventing the wheel).",
+      "- Package spatie/laravel-permission terpasang dan ter-migrate (tabel roles, permissions, model_has_roles, dst.).\n- Role 'admin' dan 'pengguna' terdaftar sebagai Role resmi di package ini, selaras dengan kolom users.role yang dipakai pada E1/E9 (pilih salah satu sebagai sumber kebenaran tunggal — disarankan migrasi penuh ke Spatie Role & kolom users.role dijadikan cache/derivative, didiskusikan dengan tim sebelum implementasi).\n- Middleware 'role:admin' dari Spatie dapat dipakai sebagai alternatif/pelengkap middleware kustom EnsureUserIsAdmin (E1-4).",
+      "Should",
+      "5",
+      "Rilis 1 - Fondasi",
+      "Kebutuhan keamanan non-fungsional",
+      "To Do",
+      "Jalankan `composer require spatie/laravel-permission`, publish config & migration (`php artisan vendor:publish --provider=\"Spatie\\Permission\\PermissionServiceProvider\"`), lalu `php artisan migrate`. Tambahkan trait `HasRoles` pada `app/Models/User.php`. Buat seeder `RolePermissionSeeder.php` yang membuat Role::create(['name'=>'admin']) dan Role::create(['name'=>'pengguna']). PENTING — Keputusan Arsitektur (bukan tugas coding langsung): tim perlu memutuskan apakah kolom users.role (dipakai di E1/E9) tetap dipertahankan sebagai sumber kebenaran sederhana, atau digantikan penuh oleh sistem Role Spatie, agar tidak terjadi dua sumber kebenaran peran yang saling bertentangan."
+    ],
+    [
+      "BL-050",
+      "E10. Non-Fungsional, Keamanan & Infrastruktur",
+      "Storage config: config/filesystems.php | Command: php artisan storage:link",
+      "Sebagai Tim Pengembang, saya perlu konfigurasi penyimpanan berkas (foto profil, bukti transfer donasi) yang aman dan terpisah antara berkas publik dan privat, agar data sensitif (bukti transfer) tidak dapat diakses sembarang orang lewat URL langsung.",
+      "- Disk 'public' dipakai untuk berkas yang boleh diakses umum (mis. foto artikel, foto Qori) dan sudah di-symlink (`php artisan storage:link`).\n- Disk terpisah (mis. 'private' atau 'local') dipakai untuk bukti transfer donasi (E7), diakses hanya melalui controller admin yang memvalidasi otorisasi, bukan URL publik langsung.\n- Validasi upload (mimes, max size) diterapkan konsisten di seluruh Form Request yang menerima file (Donation, Edit Foto Profil, dsb).",
+      "Must",
+      "3",
+      "Rilis 1 - Fondasi",
+      "Prototype 'Upload Bukti Transfer' pada view-donasi",
+      "To Do",
+      "Konfigurasi `config/filesystems.php` disk 'private' => ['driver'=>'local','root'=>storage_path('app/private'),'visibility'=>'private']. Jalankan `php artisan storage:link` agar disk 'public' dapat diakses via /storage. Pastikan seluruh Form Request yang menerima upload (DonationRequest di E7, dan Form Request Edit Foto Profil jika ada) memakai rule 'mimes:jpg,jpeg,png,pdf|max:2048' (untuk gambar profil cukup 'mimes:jpg,jpeg,png|max:2048') secara konsisten."
+    ],
+    [
+      "BL-051",
+      "E10. Non-Fungsional, Keamanan & Infrastruktur",
+      "Testing: tests/Feature/AuthTest.php, QuranReaderTest.php, QuizTest.php, DonationTest.php",
+      "Sebagai Tim Pengembang, saya ingin memiliki automated test untuk alur inti aplikasi (login/register, baca Al-Qur'an, mengerjakan kuis, mengajukan donasi), agar regresi dapat terdeteksi lebih awal sebelum rilis ke produksi.",
+      "- Feature test AuthTest.php mencakup skenario register sukses, login sukses, login gagal (password salah).\n- Feature test QuranReaderTest.php memverifikasi halaman reader dapat diakses dan menampilkan ayat sesuai surah yang diminta.\n- Feature test QuizTest.php memverifikasi submit kuis menghitung skor & xp dengan benar (menggunakan data seeded/factory).\n- Feature test DonationTest.php memverifikasi validasi upload bukti transfer (menolak file di luar mimes yang diizinkan) dan alur verifikasi admin.\n- Seluruh test dijalankan via `php artisan test` dan lulus (green) di environment testing (database terpisah/SQLite in-memory atau PostgreSQL test schema).",
+      "Should",
+      "8",
+      "Rilis 3 - Kualitas & Rilis",
+      "Praktik rekayasa perangkat lunak standar (tidak eksplisit di prototype)",
+      "To Do",
+      "Buat factory untuk User, Surah, Ayat, Quiz, QuizQuestion, Donation (`php artisan make:factory ... `). Buat `tests/Feature/AuthTest.php` (test_register_berhasil, test_login_berhasil, test_login_gagal_password_salah menggunakan RefreshDatabase). Buat `tests/Feature/QuranReaderTest.php` (test_halaman_reader_menampilkan_ayat_surah_tertentu). Buat `tests/Feature/QuizTest.php` (test_submit_kuis_menghitung_skor_dan_xp_dengan_benar, memverifikasi GamificationService dipanggil & users.xp_total bertambah). Buat `tests/Feature/DonationTest.php` (test_upload_bukti_transfer_ditolak_jika_bukan_mimes_yang_diizinkan menggunakan Illuminate\\Http\\Testing\\File::fake(), test_admin_dapat_memverifikasi_donasi). Konfigurasi `phpunit.xml`/.env.testing memakai koneksi database testing terpisah dari produksi."
+    ],
+    [
+      "BL-052",
+      "E10. Non-Fungsional, Keamanan & Infrastruktur",
+      "Security: app/Http/Requests/* (Form Request per modul) | routes/web.php (throttle)",
+      "Sebagai Tim Pengembang, saya ingin menerapkan validasi input yang konsisten dan pembatasan laju permintaan (rate limiting) pada endpoint sensitif (login, register, submit kuis, donasi), agar aplikasi terlindungi dari input berbahaya dan penyalahgunaan (brute force/spam).",
+      "- Seluruh endpoint yang menerima input pengguna memakai Form Request khusus (tidak validasi manual tersebar di controller).\n- Route login & register dibatasi dengan throttle (mis. maksimal 5 percobaan per menit per IP) memakai middleware bawaan Laravel `throttle:login`.\n- Endpoint submit donasi dan upload file lain menerapkan pembatasan serupa untuk mencegah spam pengajuan.\n- Kesalahan validasi selalu dikembalikan dalam format konsisten (redirect back withErrors untuk web, JSON 422 untuk endpoint API/AJAX).",
+      "Must",
+      "5",
+      "Rilis 2 - Keamanan",
+      "NFR keamanan standar (tidak eksplisit di prototype, praktik wajib produksi)",
+      "To Do",
+      "Terapkan `Route::middleware('throttle:5,1')->group()` pada route POST /login dan POST /register di routes/web.php. Audit ulang seluruh Form Request yang sudah dibuat pada epic lain (LoginRequest, RegisterRequest, DonationRequest, QuizRequest, dst.) untuk memastikan tidak ada validasi yang masih ditulis manual langsung di controller. Tambahkan `Route::middleware('throttle:10,1')` pada route POST /donasi. Pastikan `bootstrap/app.php` (Laravel 13) mengaktifkan middleware `ValidateCsrfToken` secara default untuk seluruh route web (bukan API)."
+    ],
+    [
+      "BL-053",
+      "E10. Non-Fungsional, Keamanan & Infrastruktur",
+      "Build assets: vite.config.js, resources/css/app.css, tailwind.config.js",
+      "Sebagai Tim Pengembang, saya ingin mengganti pendekatan CDN Tailwind pada prototype dengan build pipeline Vite + Tailwind resmi ala Laravel, agar aset CSS/JS production lebih cepat, ter-versi, dan siap di-deploy.",
+      "- tailwind.config.js mendefinisikan warna kustom tazkia (navy #132c5a, navyLight #1e4082, orange #f37021, orangeLight #f68e4f) dan font Inter/Amiri sesuai prototype.\n- `npm run build` menghasilkan aset terkompilasi (versioned) yang dirujuk melalui @vite directive di Blade layout, menggantikan tag <script src=\"cdn.tailwindcss.com\">.\n- Dark mode class-based (darkMode:'class') tetap berfungsi sama seperti pada prototype (toggle via localStorage).\n- Ukuran bundle CSS/JS akhir wajar (tidak memuat seluruh utility Tailwind yang tidak dipakai, berkat JIT/purge otomatis).",
+      "Should",
+      "5",
+      "Rilis 2 - Infrastruktur",
+      "Prototype menggunakan Tailwind CDN — perlu migrasi ke build pipeline resmi",
+      "To Do",
+      "Jalankan `npm install -D tailwindcss postcss autoprefixer @tailwindcss/vite` (sesuai integrasi Tailwind v4 dengan Vite bila dipakai tim, atau versi yang kompatibel Laravel 13 starter kit) lalu `npx tailwindcss init -p`. Salin definisi warna & font kustom dari `<script>tailwind.config = {...}</script>` pada prototype ke `tailwind.config.js` (theme.extend.colors.tazkia, theme.extend.fontFamily). Buat `resources/css/app.css` dengan @tailwind base/components/utilities. Update `resources/views/layouts/app.blade.php` & `admin/layouts/app.blade.php` memakai `@vite(['resources/css/app.css','resources/js/app.js'])` menggantikan tag <script src=cdn.tailwindcss.com>. Pastikan class dark mode & toggle JS (toggleDarkMode) tetap kompatibel setelah migrasi."
+    ],
+    [
+      "BL-054",
+      "E10. Non-Fungsional, Keamanan & Infrastruktur",
+      "Deployment: .env.production (contoh), Procfile/supervisor config untuk queue worker",
+      "Sebagai Tim Pengembang, saya perlu panduan/konfigurasi dasar deployment (queue worker untuk notifikasi, scheduler untuk cache jadwal sholat) di server produksi, agar fitur asinkron (E7 notifikasi, E6 pembersihan cache) benar-benar berjalan setelah aplikasi live.",
+      "- Tersedia contoh konfigurasi supervisor (atau systemd service) untuk menjalankan `php artisan queue:work` secara terus-menerus dengan auto-restart saat gagal.\n- Cron job server menjalankan `php artisan schedule:run` setiap menit agar Laravel Scheduler (E6 pembersihan cache jadwal sholat) berjalan sesuai jadwal.\n- Dokumen singkat (README/DEPLOY.md) mencantumkan langkah build produksi: composer install --no-dev --optimize-autoloader, npm run build, php artisan migrate --force, php artisan config:cache, php artisan route:cache.",
+      "Should",
+      "3",
+      "Rilis 3 - Kualitas & Rilis",
+      "Kebutuhan operasional non-fungsional",
+      "To Do",
+      "Buat file contoh `deploy/supervisor-queue.conf` berisi konfigurasi supervisor standar Laravel (command=php /path/artisan queue:work --sleep=3 --tries=3, autostart=true, autorestart=true, numprocs=2). Tambahkan instruksi cron job `* * * * * cd /path-ke-project && php artisan schedule:run >> /dev/null 2>&1` pada dokumen `DEPLOY.md`. Susun `DEPLOY.md` ringkas berisi urutan perintah build produksi (composer install --no-dev --optimize-autoloader, npm ci && npm run build, php artisan migrate --force, php artisan config:cache, php artisan route:cache, php artisan view:cache)."
+    ]
+  ],
+  "Skema Data": [
+    [
+      "",
+      "Skema Data (Referensi Tabel PostgreSQL)",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Ringkasan tabel inti yang dipakai berulang kali di kolom 'AI Build Prompt' pada sheet Backlog. Gunakan sheet ini sebagai acuan tunggal (single source of truth) agar penamaan kolom & tipe data konsisten di seluruh migration Laravel.",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Tabel",
+      "Kolom Kunci",
+      "Tipe Data Utama",
+      "Relasi (FK)",
+      "Epic Terkait"
+    ],
+    [
+      "",
+      "users",
+      "id, name, email, password, role, avatar_url, xp_total, streak_count, last_active_at, is_active",
+      "role: string (pengguna/admin); xp_total, streak_count: integer",
+      "-",
+      "E1, E5, E9, E10"
+    ],
+    [
+      "",
+      "surahs",
+      "id, nomor, nama_arab, nama_latin, arti, jumlah_ayat, tempat_turun, deskripsi",
+      "nomor: unsignedSmallInteger unique 1-114",
+      "hasMany ayats",
+      "E2"
+    ],
+    [
+      "",
+      "ayats",
+      "id, surah_id, nomor_ayat, teks_arab, teks_latin, teks_terjemah, juz, halaman, audio_url",
+      "unique(surah_id, nomor_ayat)",
+      "belongsTo surahs; hasMany ayat_kata",
+      "E2"
+    ],
+    [
+      "",
+      "ayat_kata",
+      "id, ayat_id, urutan, kata_arab, arti_kata",
+      "urutan: unsignedSmallInteger",
+      "belongsTo ayats",
+      "E2"
+    ],
+    [
+      "",
+      "tajwid_rules",
+      "id, kategori, nama_hukum, deskripsi, warna_badge, urutan",
+      "warna_badge: string(7) hex",
+      "-",
+      "E2, E3"
+    ],
+    [
+      "",
+      "hadith_books",
+      "id, nama, nama_arab, penulis, jumlah_hadits, urutan",
+      "-",
+      "hasMany hadiths",
+      "E4"
+    ],
+    [
+      "",
+      "hadith_themes",
+      "id, nama_tema, deskripsi, urutan",
+      "-",
+      "hasMany hadiths (nullable)",
+      "E4"
+    ],
+    [
+      "",
+      "hadith_status",
+      "id, nama_status, deskripsi, warna_badge",
+      "nama_status: Shahih/Hasan/Dhaif",
+      "hasMany hadiths",
+      "E4"
+    ],
+    [
+      "",
+      "hadiths",
+      "id, hadith_book_id, hadith_theme_id, hadith_status_id, nomor_hadits, teks_arab, teks_terjemah, perawi, search_vector",
+      "search_vector: tsvector generated (GIN index)",
+      "belongsTo hadith_books/themes/status",
+      "E4"
+    ],
+    [
+      "",
+      "ayat_hadits_ekonomi",
+      "id, kategori, judul, isi_singkat, referensi_ayat_id, referensi_hadits_id",
+      "min. salah satu referensi wajib diisi (validasi aplikasi)",
+      "belongsTo ayats / hadiths (nullable)",
+      "E8"
+    ],
+    [
+      "",
+      "quizzes",
+      "id, judul, kategori, tipe, deskripsi, level_kesulitan, xp_reward, status_aktif",
+      "tipe: harian/kategori/game",
+      "hasMany quiz_questions, quiz_attempts",
+      "E5"
+    ],
+    [
+      "",
+      "quiz_questions",
+      "id, quiz_id, pertanyaan, tipe_soal, pilihan_jawaban (json), jawaban_benar, urutan",
+      "tipe_soal: pilihan_ganda/lengkapi_ayat/susun_terjemahan",
+      "belongsTo quizzes",
+      "E5"
+    ],
+    [
+      "",
+      "quiz_attempts",
+      "id, quiz_id, user_id, skor, jumlah_benar, jumlah_soal, durasi_detik, xp_didapat, completed_at",
+      "-",
+      "belongsTo quizzes, users",
+      "E5, E9"
+    ],
+    [
+      "",
+      "prayer_schedule_cache",
+      "id, kota, latitude, longitude, tanggal, subuh, dzuhur, ashar, maghrib, isya, imsak, terbit, raw_response",
+      "unique(kota, tanggal); raw_response: json",
+      "-",
+      "E6"
+    ],
+    [
+      "",
+      "donations",
+      "id, user_id, nominal, bukti_transfer_path, pesan_kesan, status, verified_by, verified_at",
+      "nominal: decimal(15,2); status: menunggu_verifikasi/terverifikasi/ditolak",
+      "belongsTo users (nullable, self-ref verified_by)",
+      "E7, E9"
+    ],
+    [
+      "",
+      "bank_accounts",
+      "id, nama_bank, nomor_rekening, atas_nama",
+      "-",
+      "-",
+      "E7"
+    ],
+    [
+      "",
+      "bookmarks",
+      "id, user_id, ayat_id, catatan",
+      "unique(user_id, ayat_id)",
+      "belongsTo users, ayats",
+      "E2"
+    ],
+    [
+      "",
+      "reading_progress",
+      "id, user_id, ayat_id",
+      "unique(user_id)",
+      "belongsTo users, ayats",
+      "E2"
+    ],
+    [
+      "",
+      "qori_profiles",
+      "id, nama, foto_url, kode",
+      "-",
+      "-",
+      "E2"
+    ],
+    [
+      "",
+      "articles",
+      "id, judul, ringkasan, isi, gambar_url, penulis, published_at",
+      "-",
+      "-",
+      "E1"
+    ],
+    [
+      "",
+      "activity_logs",
+      "id, user_id, tipe_aktivitas, deskripsi",
+      "user_id nullable",
+      "belongsTo users (nullable)",
+      "E9, E7"
+    ]
+  ],
+  "Legenda": [
+    [
+      "",
+      "Legenda & Metodologi",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Prioritas (MoSCoW)",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Must",
+      "Wajib ada — fitur inti tanpa ini aplikasi tidak dapat digunakan sesuai tujuan produk.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Should",
+      "Penting, memberi nilai signifikan, namun aplikasi tetap dapat berjalan tanpa fitur ini di rilis awal.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Could",
+      "Nilai tambah (nice-to-have) — dikerjakan jika kapasitas tim memungkinkan.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Won't",
+      "Disepakati di luar cakupan versi 1.0 saat ini.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Story Points",
+      "Estimasi relatif kompleksitas menggunakan skala Fibonacci (1, 2, 3, 5, 8, 13). Semakin besar angka, semakin kompleks/berisiko item tersebut.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Rilis / Sprint",
+      "Pengelompokan usulan rilis berdasarkan urutan ketergantungan: Rilis 1 (Fondasi: Auth, skema data inti, Home, Tajwid dasar) -> Rilis 2 (Reader lanjutan, Kuis & Gamifikasi, Donasi, Admin Fondasi, Keamanan) -> Rilis 3 (Admin Lanjutan, konten lanjutan, kualitas & rilis produksi).",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Referensi",
+      "Menunjuk ke bagian/fungsi pada file prototype HTML (aplikasi_al_quran_tazkia.html, hadist.html) yang menjadi acuan tampilan & alur, atau ke kebutuhan non-fungsional standar bila tidak eksplisit ada di prototype.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "AI Build Prompt",
+      "Instruksi siap pakai (Bahasa Indonesia) yang dapat langsung ditempel ke asisten coding AI (mis. Claude Code) untuk mengimplementasikan item backlog memakai Laravel 13 + PHP 8.5 + PostgreSQL, lengkap dengan nama file konkret (Controller, Model, Migration, Blade View, Route) mengikuti konvensi Laravel.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Konvensi Penamaan File (Laravel)",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Controller",
+      "app/Http/Controllers/{Nama}Controller.php — controller admin ditaruh di app/Http/Controllers/Admin/.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Model",
+      "app/Models/{Nama}.php — nama singular, PascalCase (mis. Ayat.php, HadithBook.php).",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Migration",
+      "database/migrations/{timestamp}_create_{nama_tabel}_table.php — nama tabel snake_case jamak (mis. create_users_table.php).",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "View (Blade)",
+      "resources/views/{modul}/{nama-halaman}.blade.php — kebab-case, dikelompokkan per modul (mis. resources/views/auth/login.blade.php, resources/views/quran/reader.blade.php).",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Route",
+      "Didaftarkan di routes/web.php (halaman) atau routes/api.php (endpoint JSON/AJAX), memakai Route::resource untuk CRUD standar.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Form Request",
+      "app/Http/Requests/{Nama}Request.php — validasi terpusat, tidak ditulis manual di controller.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Service",
+      "app/Services/{Nama}Service.php — logika bisnis reusable (mis. GamificationService.php, PrayerScheduleService.php).",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Sumber Dokumen",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Prototype HTML: aplikasi_al_quran_tazkia (3).html & hadist.html (diunggah pengguna, 19 Agustus 2026). Pola metodologi backlog & kolom mengikuti Backlog_Aplikasi_Bimbel_Grase.xlsx (diunggah sebagai acuan format). Catatan: folder Google Drive yang dibagikan tidak dapat diakses langsung oleh asisten (butuh sesi login), sehingga dokumen tambahan di dalamnya (bila ada, mis. SRS/BRD/SDD) belum tercermin di backlog ini.",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ]
+}

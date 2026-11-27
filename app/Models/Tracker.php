@@ -1,0 +1,15 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Tracker extends Model
+{
+    protected $fillable = ['user_id', 'surah_id', 'verse_number'];
+
+    public function user()
+    {
+        return $this->belongsTo(User::class);
+    }
+}
